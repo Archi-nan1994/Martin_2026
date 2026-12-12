@@ -144,7 +144,7 @@ p { margin: 0 0 18px; }
 
 /* ---------- 正文 ---------- */
 .prose { max-width: 74ch; }
-.wrap.prose { margin-inline: 0 auto; }
+.wrap.prose { margin-inline: auto; }
 .prose p { color: var(--ink-2); }
 .prose h3 { font-size: 18px; margin: 30px 0 12px; font-weight: 600; }
 .prose .en { font-size: 11px; letter-spacing: .22em; color: var(--muted); text-transform: uppercase; }
