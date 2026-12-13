@@ -117,25 +117,14 @@ p { margin: 0 0 18px; }
 .figure-tag i { font-style: normal; font-size: 10px; color: #f0a17a; }
 .figure-link:hover .figure-tag { background: rgba(207, 91, 40, .9); }
 
-/* ---------- 首屏全幅配图 ---------- */
-.hero-bleed {
-  position: relative; display: block; width: 100%; margin-top: 10px;
-  overflow: hidden; background: var(--navy); line-height: 0;
+/* ---------- 首屏配图（与正文字栏同宽，完整显示不裁切） ---------- */
+.hero-media {
+  position: relative; display: block; margin-top: 34px; overflow: hidden;
+  border-radius: var(--radius); background: var(--navy); line-height: 0;
+  box-shadow: var(--shadow); border: 1px solid rgba(18, 21, 26, .08);
 }
-.hero-bleed img {
-  width: 100%; height: auto; max-height: 80vh; object-fit: cover;
-  transition: transform .9s cubic-bezier(.2, .7, .3, 1), filter .5s;
-}
-.hero-bleed:hover img { transform: scale(1.02); filter: brightness(.9); }
-.hero-bleed-tag {
-  position: absolute; left: 50%; bottom: 32px; transform: translateX(-50%);
-  display: inline-flex; align-items: center; gap: 9px; line-height: 1;
-  padding: 13px 22px; border-radius: 999px; font-size: 14px; letter-spacing: .05em;
-  color: #fff; background: rgba(18, 21, 26, .6); backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, .3); transition: background .3s;
-}
-.hero-bleed-tag i { font-style: normal; font-size: 11px; color: #f5b08c; }
-.hero-bleed:hover .hero-bleed-tag { background: rgba(207, 91, 40, .92); }
+.hero-media img { width: 100%; height: auto; display: block; }
+.hero-media:hover img { filter: brightness(.92); }
 
 /* ---------- 论文下载 ---------- */
 .pdflist { margin-top: 26px; display: grid; gap: 10px; }
@@ -580,7 +569,6 @@ p { margin: 0 0 18px; }
   .buy-row { gap: 14px; }
   .friends-3 { flex-wrap: wrap; gap: 12px; }
   .friends-3 a { flex: 1 1 45%; }
-  .hero-bleed img { max-height: 46vh; }
-  .hero-bleed-tag { bottom: 16px; padding: 10px 16px; font-size: 12.5px; }
+  .hero-media { margin-top: 22px; }
   .figure-tag { left: 12px; bottom: 12px; padding: 8px 13px; font-size: 12px; }
 }
