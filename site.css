@@ -190,6 +190,7 @@ p { margin: 0 0 18px; }
 
 /* ---------- 正文 ---------- */
 .prose { max-width: 74ch; }
+.prose.wide { max-width: none; }
 .wrap.prose { margin-inline: auto; }
 .prose p { color: var(--ink-2); }
 .prose h3 { font-size: 18px; margin: 30px 0 12px; font-weight: 600; }
