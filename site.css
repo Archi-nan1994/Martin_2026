@@ -452,11 +452,14 @@ p { margin: 0 0 18px; }
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
+.linkcards.two { grid-template-columns: repeat(2, 1fr); }
 .linkcard {
   display: flex;
   align-items: center;
   gap: 18px;
   padding: 24px;
+  color: inherit;
+  text-decoration: none;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--radius);
