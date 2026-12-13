@@ -349,7 +349,9 @@ p { margin: 0 0 18px; }
   .qrs { grid-template-columns: repeat(2, 1fr); }
   .hero-meta { gap: 18px; }
   .sec-head { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .brand img { height: 27px; }
+  .site-header .bar { gap: 14px; }
+  .brand img { height: 23px; }
+  .footer .brand img { height: 26px; }
 }/* ============ 补充组件 ============ */
 
 /* 小节标题 */
@@ -589,4 +591,10 @@ p { margin: 0 0 18px; }
   .friends-3 a { flex: 1 1 45%; }
   .hero-media { margin-top: 22px; }
   .figure-tag { left: 12px; bottom: 12px; padding: 8px 13px; font-size: 12px; }
+}
+/* 移动端：四栏工作流改两栏，避免横向溢出 */
+@media (max-width: 760px) {
+  .stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stage:nth-child(2n) { border-right: 0; }
+  .stage:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
 }
