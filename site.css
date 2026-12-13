@@ -98,6 +98,62 @@ p { margin: 0 0 18px; }
 }
 .figure img { width: 100%; height: 100%; object-fit: cover; }
 
+/* 可点击配图 */
+.figure-link { position: relative; display: block; margin: 0; }
+.figure-link::after {
+  content: ""; position: absolute; inset: 0; background: rgba(18, 21, 26, 0);
+  transition: background .35s;
+}
+.figure-link:hover::after { background: rgba(18, 21, 26, .12); }
+.figure-link img { transition: transform .8s cubic-bezier(.2, .7, .3, 1); }
+.figure-link:hover img { transform: scale(1.03); }
+.figure-tag {
+  position: absolute; left: 20px; bottom: 18px; z-index: 2;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 16px; border-radius: 999px; font-size: 13px; line-height: 1;
+  color: #fff; background: rgba(18, 21, 26, .58); backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, .26); transition: background .3s;
+}
+.figure-tag i { font-style: normal; font-size: 10px; color: #f0a17a; }
+.figure-link:hover .figure-tag { background: rgba(207, 91, 40, .9); }
+
+/* ---------- 首屏全幅配图 ---------- */
+.hero-bleed {
+  position: relative; display: block; width: 100%; margin-top: 10px;
+  overflow: hidden; background: var(--navy); line-height: 0;
+}
+.hero-bleed img {
+  width: 100%; height: auto; max-height: 80vh; object-fit: cover;
+  transition: transform .9s cubic-bezier(.2, .7, .3, 1), filter .5s;
+}
+.hero-bleed:hover img { transform: scale(1.02); filter: brightness(.9); }
+.hero-bleed-tag {
+  position: absolute; left: 50%; bottom: 32px; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: 9px; line-height: 1;
+  padding: 13px 22px; border-radius: 999px; font-size: 14px; letter-spacing: .05em;
+  color: #fff; background: rgba(18, 21, 26, .6); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, .3); transition: background .3s;
+}
+.hero-bleed-tag i { font-style: normal; font-size: 11px; color: #f5b08c; }
+.hero-bleed:hover .hero-bleed-tag { background: rgba(207, 91, 40, .92); }
+
+/* ---------- 论文下载 ---------- */
+.pdflist { margin-top: 26px; display: grid; gap: 10px; }
+.pdflist-t {
+  font-size: 11px; letter-spacing: .22em; text-transform: uppercase;
+  color: var(--muted); font-weight: 700;
+}
+.pdflist a {
+  display: inline-flex; align-items: center; gap: 9px; font-size: 14.5px; color: var(--ink-2);
+  border-bottom: 1px solid var(--line); padding-bottom: 8px; width: fit-content; transition: color .25s, border-color .25s;
+}
+.pdflist a::before { content: "↓"; color: var(--amber); font-size: 13px; }
+.pdflist a:hover { color: var(--amber); border-color: var(--amber); }
+
+/* 教学体系卡片可点击 */
+.syscard { text-decoration: none; color: inherit; }
+.syscard .more { margin-top: auto; }
+
 /* ---------- 通用区块 ---------- */
 .section { padding: 74px 0; }
 .section + .section { border-top: 1px solid var(--line); }
@@ -242,6 +298,9 @@ p { margin: 0 0 18px; }
 }
 .friends a:hover { transform: translateY(-4px); box-shadow: 0 18px 34px -22px rgba(18, 21, 26, .55); }
 .friends img { width: 100%; height: 100%; object-fit: cover; }
+.friends-3 { flex-wrap: nowrap; gap: 22px; }
+.friends-3 a { width: auto; height: auto; aspect-ratio: 5 / 4; flex: 1 1 0; min-width: 0; border-radius: 20px; }
+.friends-3 img { object-fit: contain; padding: 34px; }
 
 /* ---------- 页脚 ---------- */
 .footer { background: var(--navy); color: rgba(255, 255, 255, .76); margin-top: 96px; padding: 64px 0 28px; }
@@ -311,6 +370,10 @@ p { margin: 0 0 18px; }
 }
 .split-side { min-width: 0; }
 .split-side p { color: var(--ink-2); }
+.split-lead {
+  font: 500 clamp(17px, 1.5vw, 20px)/1.75 "Songti SC", "Noto Serif SC", Georgia, serif;
+  color: var(--ink) !important; margin-bottom: 22px;
+}
 .split figure { margin: 0; }
 
 /* 购买按钮 + 二维码 */
@@ -515,4 +578,9 @@ p { margin: 0 0 18px; }
   .linkcards { grid-template-columns: 1fr; }
   .book-row { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
   .buy-row { gap: 14px; }
+  .friends-3 { flex-wrap: wrap; gap: 12px; }
+  .friends-3 a { flex: 1 1 45%; }
+  .hero-bleed img { max-height: 46vh; }
+  .hero-bleed-tag { bottom: 16px; padding: 10px 16px; font-size: 12.5px; }
+  .figure-tag { left: 12px; bottom: 12px; padding: 8px 13px; font-size: 12px; }
 }
