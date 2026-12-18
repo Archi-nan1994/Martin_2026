@@ -100,6 +100,43 @@
 
 .desk-note{margin-top:26px; font-size:12px; color:var(--muted); display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between}
 
+/* 文档库 */
+.lib-nav{display:flex;flex-wrap:wrap;gap:9px;margin:2px 0 30px}
+.lib-nav a{font-size:12.5px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink-2);text-decoration:none;transition:.18s}
+.lib-nav a:hover{border-color:var(--navy-2);color:var(--navy);transform:translateY(-1px)}
+.lib-cat{margin-bottom:44px}
+.lib-cat:last-child{margin-bottom:0}
+.lib-cathead{display:flex;align-items:baseline;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.lib-cathead h3{font:600 19px/1.4 "Songti SC","Noto Serif SC",Georgia,serif;margin:0}
+.lib-cathead em{font-style:normal;font-size:11.5px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.lib-cathead span{margin-left:auto;font-size:12px;color:var(--muted)}
+.lib-desc{font-size:13px;color:var(--ink-2);margin:10px 0 0;line-height:1.8}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(296px,1fr));gap:14px;margin-top:16px}
+.ditem{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px 15px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+.ditem:hover{border-color:rgba(24,43,70,.28);box-shadow:0 20px 40px -34px rgba(18,21,26,.55)}
+.dtop{display:flex;align-items:center;gap:8px}
+.dtype{font:11px/1 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:.05em;padding:4px 7px;border-radius:5px;background:rgba(24,43,70,.07);color:var(--navy)}
+.dsize{font-size:11.5px;color:var(--muted)}
+.ditem h4{margin:0;font-size:14.5px;line-height:1.62;font-weight:600;color:var(--ink);flex:1}
+.dacts{display:flex;gap:8px}
+.dbtn{flex:1;text-align:center;font:12.5px/1 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;padding:9px 0;border-radius:8px;border:1px solid var(--line);color:var(--ink-2);text-decoration:none;transition:.18s}
+.dbtn:hover{border-color:var(--navy-2);color:var(--navy)}
+.dbtn.pri{background:var(--navy);border-color:var(--navy);color:#fff}
+.dbtn.pri:hover{background:var(--navy-2);color:#fff}
+.lib-pgrid{grid-template-columns:repeat(auto-fill,minmax(360px,1fr));margin-top:16px}
+.libproj .note{margin-top:8px}
+.dfiles{list-style:none;margin:12px 0 0;padding:0;border-top:1px dashed var(--line)}
+.dfiles li{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:12.5px}
+.dtag{flex:none;font-size:10.5px;letter-spacing:.03em;padding:3px 6px;border-radius:4px;background:rgba(24,43,70,.06);color:var(--navy-2);min-width:34px;text-align:center}
+.dfiles a.t{flex:1;min-width:0;color:var(--ink-2);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dfiles a.t:hover{color:var(--amber)}
+.dfiles .ds{flex:none;font-size:11px;color:var(--muted)}
+.dfiles a.dl{flex:none;font-size:11.5px;color:var(--navy-2)}
+.more-docs{margin-top:10px}
+.more-docs summary{cursor:pointer;font-size:12.5px;color:var(--muted);list-style:none}
+.more-docs summary::-webkit-details-marker{display:none}
+.more-docs summary::before{content:"＋ ";color:var(--amber)}
+.more-docs[open] summary::before{content:"－ "}
 @media (max-width:980px){
   .desk-stats{grid-template-columns:repeat(2,1fr)}
   .jgrid,.tgrid{grid-template-columns:1fr}
@@ -215,6 +252,307 @@
         </div>
       </div>
     </section>
+
+<section class="section" id="library">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="sec-num">06</span><div class="sec-title">文档库</div><div class="sec-en">Document Library</div></div>
+          <p class="sec-desc">飞书知识库「个人科研工作台」的文档已同步到本站，共 113 份：可在线预览，也可下载原件。</p>
+        </div>
+        <div class="lib-nav"><a href="#lib-decision">选题决策 · 3</a><a href="#lib-literature">文献情报 · 10</a><a href="#lib-topic">专题储备 · 3</a><a href="#lib-tool">资料工具 · 1</a><a href="#lib-projects">课题申报档案 · 11 项</a></div>
+      <div class="lib-cat" id="lib-decision">
+        <div class="lib-cathead"><h3>选题决策</h3><em>Topic Decisions</em><span>3 份</span></div>
+        <p class="lib-desc">立项数据、诊断报告与选题论证的原始依据。</p>
+        <div class="lib-grid">
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">HTML</span><span class="dsize">148 KB</span></div>
+          <h4>2026 教育部人文社科项目立项分析报告</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d01.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d01.html" download="2026教育部人文社科项目立项分析报告.html">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">XLSX</span><span class="dsize">1.4 MB</span></div>
+          <h4>2026 立项名单与分析数据集</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d02.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d02.xlsx" download="2026教育部人文社科项目立项名单与分析数据集.xlsx">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">MD</span><span class="dsize">32 KB</span></div>
+          <h4>2027 青年基金申报诊断与选题论证报告</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d03.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d03.md" download="2027教育部人文社科青年基金申报诊断与选题论证报告.md">下载</a></div>
+        </article>
+        </div>
+      </div>
+<div class="lib-cat" id="lib-literature">
+        <div class="lib-cathead"><h3>文献情报</h3><em>Literature Intelligence</em><span>10 份</span></div>
+        <p class="lib-desc">FoAR / HSSC / npj 三刊近五年主题分析与逐篇编码数据。</p>
+        <div class="lib-grid">
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">HTML</span><span class="dsize">131 KB</span></div>
+          <h4>FoAR 2023–2026 文献主题分析报告</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d04.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d04.html" download="FoAR_2023-2026_文献主题分析报告.html">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">XLSX</span><span class="dsize">101 KB</span></div>
+          <h4>FoAR 2023–2026 文献总表</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d05.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d05.xlsx" download="FoAR_2023-2026_文献总表.xlsx">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">XLSX</span><span class="dsize">54 KB</span></div>
+          <h4>FoAR 城市活力主题文献编码表</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d06.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d06.xlsx" download="FoAR_城市活力主题文献编码表.xlsx">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">HTML</span><span class="dsize">136 KB</span></div>
+          <h4>FoAR 数字设计主题深度分析</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d07.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d07.html" download="FoAR_数字设计主题深度分析_2023-2026.html">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">XLSX</span><span class="dsize">49 KB</span></div>
+          <h4>FoAR 数字设计主题文献编码表</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d08.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d08.xlsx" download="FoAR_数字设计主题文献编码表.xlsx">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">HTML</span><span class="dsize">165 KB</span></div>
+          <h4>FoAR 遗产主题深度分析</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d09.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d09.html" download="FoAR_遗产主题深度分析_2023-2026.html">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">XLSX</span><span class="dsize">58 KB</span></div>
+          <h4>FoAR 遗产主题文献编码表</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d10.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d10.xlsx" download="FoAR_遗产主题文献编码表.xlsx">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">PDF</span><span class="dsize">1.3 MB</span></div>
+          <h4>HSSC 近五年发文主题分析报告</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d11.pdf" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d11.pdf" download="HSSC_近五年发文主题分析报告_1792719666869496288.pdf">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">ZIP</span><span class="dsize">275 KB</span></div>
+          <h4>npj Heritage Science 近五年文献分析报告</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d12.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d12.zip" download="npj_Heritage_Science近五年文献分析报告.zip">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">CSV</span><span class="dsize">2.1 MB</span></div>
+          <h4>附录 · 逐篇主题分类（8057 篇）</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d13.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d13.csv" download="附录_逐篇主题分类_8057篇.csv">下载</a></div>
+        </article>
+        </div>
+      </div>
+<div class="lib-cat" id="lib-topic">
+        <div class="lib-cathead"><h3>专题储备</h3><em>Topic Reserves</em><span>3 份</span></div>
+        <p class="lib-desc">可延展为课题的研究综述与数据集调研。</p>
+        <div class="lib-grid">
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">HTML</span><span class="dsize">102 KB</span></div>
+          <h4>计算性设计适老化改造系统综述</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d14.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d14.html" download="计算性设计适老化改造系统综述_2026-11-04.html">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">MD</span><span class="dsize">24 KB</span></div>
+          <h4>数字化与 AI 主题深度分析报告</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d15.preview.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d15.md" download="数字化与AI主题深度分析报告.md">下载</a></div>
+        </article>
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">HTML</span><span class="dsize">257 KB</span></div>
+          <h4>住宅建筑开源数据集调研报告</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d16.html" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d16.html" download="住宅建筑开源数据集调研报告_2026-11-03.html">下载</a></div>
+        </article>
+        </div>
+      </div>
+<div class="lib-cat" id="lib-tool">
+        <div class="lib-cathead"><h3>资料工具</h3><em>Reference Tools</em><span>1 份</span></div>
+        <p class="lib-desc">投稿与出版相关的名录类工具。</p>
+        <div class="lib-grid">
+        <article class="ditem">
+          <div class="dtop"><span class="dtype">PDF</span><span class="dsize">108 KB</span></div>
+          <h4>“全国百佳图书出版单位”名单</h4>
+          <div class="dacts"><a class="dbtn" href="assets/kygzt/d17.pdf" target="_blank" rel="noopener">在线预览</a><a class="dbtn pri" href="assets/kygzt/d17.pdf" download="“全国百佳图书出版单位”名单.pdf">下载</a></div>
+        </article>
+        </div>
+      </div>
+<div class="lib-cat" id="lib-projects">
+        <div class="lib-cathead"><h3>课题申报档案</h3><em>Project Archives</em><span>11 项</span></div>
+        <p class="lib-desc">每项课题的申报书、论证活页、预算与汇总等核心文书，可直接预览或下载；参考文献、图片素材与设计源文件保留在飞书知识库。</p>
+        <div class="pgrid lib-pgrid">
+        <article class="pcard libproj">
+          <header><h3>2026 吉老师 重点项目申报</h3><span class="state s-co">9 份文书</span></header>
+          <p class="note">完整档案 123 个文件 / 238.1 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p01_01.pdf" target="_blank" rel="noopener" title="2025_预算说明书">2025_预算说明书</a><span class="ds">134 KB</span><a class="dl" href="assets/kygzt/p01_01.pdf" download="2025_预算说明书.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_10.pdf" target="_blank" rel="noopener" title="申请书草稿-2025-2-5">申请书草稿-2025-2-5</a><span class="ds">2.8 MB</span><a class="dl" href="assets/kygzt/p01_10.pdf" download="申请书草稿-2025-2-5.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_11.pdf" target="_blank" rel="noopener" title="申请书草稿-2026-1-22">申请书草稿-2026-1-22</a><span class="ds">3.1 MB</span><a class="dl" href="assets/kygzt/p01_11.pdf" download="申请书草稿-2026-1-22.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_12.pdf" target="_blank" rel="noopener" title="申请书草稿-2026-1-30_yan">申请书草稿-2026-1-30_yan</a><span class="ds">1.6 MB</span><a class="dl" href="assets/kygzt/p01_12.pdf" download="申请书草稿-2026-1-30_yan.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_13.pdf" target="_blank" rel="noopener" title="申请书草稿-2026-2-24-csq">申请书草稿-2026-2-24-csq</a><span class="ds">2.5 MB</span><a class="dl" href="assets/kygzt/p01_13.pdf" download="申请书草稿-2026-2-24-csq.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_14.pdf" target="_blank" rel="noopener" title="申请书草稿-2026-2-25-yhn">申请书草稿-2026-2-25-yhn</a><span class="ds">2.5 MB</span><a class="dl" href="assets/kygzt/p01_14.pdf" download="申请书草稿-2026-2-25-yhn.docx">下载</a></li>
+          </ul>
+          <details class="more-docs"><summary>展开其余 3 份文书</summary><ul class="dfiles">
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_15.pdf" target="_blank" rel="noopener" title="申请书草稿-2026-2-28 - 副本">申请书草稿-2026-2-28 - 副本</a><span class="ds">2.6 MB</span><a class="dl" href="assets/kygzt/p01_15.pdf" download="申请书草稿-2026-2-28 - 副本.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_16.pdf" target="_blank" rel="noopener" title="申请书草稿-2026-2-28">申请书草稿-2026-2-28</a><span class="ds">2.2 MB</span><a class="dl" href="assets/kygzt/p01_16.pdf" download="申请书草稿-2026-2-28.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p01_17.pdf" target="_blank" rel="noopener" title="申请书草稿-2026-3-3_yhn">申请书草稿-2026-3-3_yhn</a><span class="ds">2.2 MB</span><a class="dl" href="assets/kygzt/p01_17.pdf" download="申请书草稿-2026-3-3_yhn.docx">下载</a></li></ul></details>
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 国家青基</h3><span class="state s-co">0 份文书</span></header>
+          <p class="note">完整档案 93 个文件 / 405.6 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            
+          </ul>
+          
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 教育部人文社科</h3><span class="state s-co">52 份文书</span></header>
+          <p class="note">完整档案 242 个文件 / 478.3 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_01.pdf" target="_blank" rel="noopener" title="0703教育部2026年人文社科一般项目申请评审书">0703教育部2026年人文社科一般项目申请评审书</a><span class="ds">2.6 MB</span><a class="dl" href="assets/kygzt/p03_01.pdf" download="0703教育部2026年人文社科一般项目申请评审书.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_02.pdf" target="_blank" rel="noopener" title="0704教育部2026年人文社科一般项目申请评审书">0704教育部2026年人文社科一般项目申请评审书</a><span class="ds">2.6 MB</span><a class="dl" href="assets/kygzt/p03_02.pdf" download="0704教育部2026年人文社科一般项目申请评审书.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p03_03.pdf" target="_blank" rel="noopener" title="2026_选题重构报告_水网地区历史文化街区韧性研究">2026_选题重构报告_水网地区历史文化街区韧性研究</a><span class="ds">1.3 MB</span><a class="dl" href="assets/kygzt/p03_03.pdf" download="2026_选题重构报告_水网地区历史文化街区韧性研究.docx">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_04.pdf" target="_blank" rel="noopener" title="2026_选题重构报告_水网地区历史文化街区韧性研究">2026_选题重构报告_水网地区历史文化街区韧性研究</a><span class="ds">1.4 MB</span><a class="dl" href="assets/kygzt/p03_04.pdf" download="2026_选题重构报告_水网地区历史文化街区韧性研究.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p03_05.pdf" target="_blank" rel="noopener" title="申报书_提交版">申报书_提交版</a><span class="ds">855 KB</span><a class="dl" href="assets/kygzt/p03_05.pdf" download="申报书_提交版.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p03_06.docx" target="_blank" rel="noopener" title="~$申报书草稿">~$申报书草稿</a><span class="ds">1 KB</span><a class="dl" href="assets/kygzt/p03_06.docx" download="~$申报书草稿.docx">下载</a></li>
+          </ul>
+          <details class="more-docs"><summary>展开其余 46 份文书</summary><ul class="dfiles">
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_07.pdf" target="_blank" rel="noopener" title="丛天柱-教育部2024青年项目申请评审书">丛天柱-教育部2024青年项目申请评审书</a><span class="ds">1.7 MB</span><a class="dl" href="assets/kygzt/p03_07.pdf" download="丛天柱-教育部2024青年项目申请评审书.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_08.pdf" target="_blank" rel="noopener" title="国务院关于印发《城市更新“十五五”规划》的通知_国务院文件_中国政府网">国务院关于印发《城市更新“十五五”规划》的通知_国务院文件_中国政府网</a><span class="ds">2.2 MB</span><a class="dl" href="assets/kygzt/p03_08.pdf" download="国务院关于印发《城市更新“十五五”规划》的通知_国务院文件_中国政府网.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_09.pdf" target="_blank" rel="noopener" title="2023年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项">2023年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项</a><span class="ds">1006 KB</span><a class="dl" href="assets/kygzt/p03_09.pdf" download="2023年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_10.pdf" target="_blank" rel="noopener" title="2024年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项">2024年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项</a><span class="ds">1.5 MB</span><a class="dl" href="assets/kygzt/p03_10.pdf" download="2024年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_11.pdf" target="_blank" rel="noopener" title="2025年度教育部人文社会科学研究新疆项目评审结果公示一览表">2025年度教育部人文社会科学研究新疆项目评审结果公示一览表</a><span class="ds">113 KB</span><a class="dl" href="assets/kygzt/p03_11.pdf" download="2025年度教育部人文社会科学研究新疆项目评审结果公示一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_12.pdf" target="_blank" rel="noopener" title="2025年度教育部人文社会科学研究西部和边疆地区项目评审结果公示一览表">2025年度教育部人文社会科学研究西部和边疆地区项目评审结果公示一览表</a><span class="ds">327 KB</span><a class="dl" href="assets/kygzt/p03_12.pdf" download="2025年度教育部人文社会科学研究西部和边疆地区项目评审结果公示一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_13.pdf" target="_blank" rel="noopener" title="2025年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目评审结果公示一览表">2025年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目评审结果公示一览表</a><span class="ds">1.1 MB</span><a class="dl" href="assets/kygzt/p03_13.pdf" download="2025年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目评审结果公示一览表.pdf">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p03_14.pdf" target="_blank" rel="noopener" title="A-校内通知-关于2026年度教育部人文社会科学研究一般项目申报工作的通知">A-校内通知-关于2026年度教育部人文社会科学研究一般项目申报工作的通知</a><span class="ds">376 KB</span><a class="dl" href="assets/kygzt/p03_14.pdf" download="A-校内通知-关于2026年度教育部人文社会科学研究一般项目申报工作的通知.doc">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p03_15.pdf" target="_blank" rel="noopener" title="B-校内通知-关于教育部2026年高校思政课教师研究专项一般项目申报工作的通知">B-校内通知-关于教育部2026年高校思政课教师研究专项一般项目申报工作的通知</a><span class="ds">318 KB</span><a class="dl" href="assets/kygzt/p03_15.pdf" download="B-校内通知-关于教育部2026年高校思政课教师研究专项一般项目申报工作的通知.doc">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p03_16.pdf" target="_blank" rel="noopener" title="C-校内通知-关于2026年度教育部人文社会科学研究专项任务项目（高校辅导员研究）申报工作的通知">C-校内通知-关于2026年度教育部人文社会科学研究专项任务项目（高校辅导员研究）申报工作的通知</a><span class="ds">255 KB</span><a class="dl" href="assets/kygzt/p03_16.pdf" download="C-校内通知-关于2026年度教育部人文社会科学研究专项任务项目（高校辅导员研究）申报工作的通知.doc">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p03_17.pdf" target="_blank" rel="noopener" title="C-附件：2026年度教育部人文社会科学研究专项任务项目（高校辅导员研究）课题指南">C-附件：2026年度教育部人文社会科学研究专项任务项目（高校辅导员研究）课题指南</a><span class="ds">242 KB</span><a class="dl" href="assets/kygzt/p03_17.pdf" download="C-附件：2026年度教育部人文社会科学研究专项任务项目（高校辅导员研究）课题指南.docx">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p03_18.pdf" target="_blank" rel="noopener" title="D-校内通知-关于2026年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）申报工作的通知">D-校内通知-关于2026年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）申报工作的通知</a><span class="ds">277 KB</span><a class="dl" href="assets/kygzt/p03_18.pdf" download="D-校内通知-关于2026年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）申报工作的通知.doc">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p03_19.pdf" target="_blank" rel="noopener" title="D-附件：2026年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）课题指南">D-附件：2026年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）课题指南</a><span class="ds">190 KB</span><a class="dl" href="assets/kygzt/p03_19.pdf" download="D-附件：2026年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）课题指南.docx">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_20.pdf" target="_blank" rel="noopener" title="1.  2021年度高校思想政治理论课教师研究专项立项结果一览表">1.  2021年度高校思想政治理论课教师研究专项立项结果一览表</a><span class="ds">247 KB</span><a class="dl" href="assets/kygzt/p03_20.pdf" download="1.  2021年度高校思想政治理论课教师研究专项立项结果一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_21.pdf" target="_blank" rel="noopener" title="2.  2021年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表">2.  2021年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表</a><span class="ds">727 KB</span><a class="dl" href="assets/kygzt/p03_21.pdf" download="2.  2021年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_22.pdf" target="_blank" rel="noopener" title="3.  2021年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表">3.  2021年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表</a><span class="ds">71 KB</span><a class="dl" href="assets/kygzt/p03_22.pdf" download="3.  2021年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_23.pdf" target="_blank" rel="noopener" title="4.  2021年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表">4.  2021年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表</a><span class="ds">181 KB</span><a class="dl" href="assets/kygzt/p03_23.pdf" download="4.  2021年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_24.pdf" target="_blank" rel="noopener" title="5.  2021年度教育部哲学社会科学研究重大课题攻关项目立项一览表">5.  2021年度教育部哲学社会科学研究重大课题攻关项目立项一览表</a><span class="ds">224 KB</span><a class="dl" href="assets/kygzt/p03_24.pdf" download="5.  2021年度教育部哲学社会科学研究重大课题攻关项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_25.pdf" target="_blank" rel="noopener" title="6.  2021年度教育部哲学社会科学研究后期资助项目立项一览表">6.  2021年度教育部哲学社会科学研究后期资助项目立项一览表</a><span class="ds">353 KB</span><a class="dl" href="assets/kygzt/p03_25.pdf" download="6.  2021年度教育部哲学社会科学研究后期资助项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_26.pdf" target="_blank" rel="noopener" title="1.  2022年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表">1.  2022年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表</a><span class="ds">901 KB</span><a class="dl" href="assets/kygzt/p03_26.pdf" download="1.  2022年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_27.pdf" target="_blank" rel="noopener" title="2.  2022年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表">2.  2022年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表</a><span class="ds">90 KB</span><a class="dl" href="assets/kygzt/p03_27.pdf" download="2.  2022年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_28.pdf" target="_blank" rel="noopener" title="3.  2022年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表">3.  2022年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表</a><span class="ds">251 KB</span><a class="dl" href="assets/kygzt/p03_28.pdf" download="3.  2022年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_29.pdf" target="_blank" rel="noopener" title="4.  2022年度高校思想政治理论课教师研究专项一般项目立项结果一览表">4.  2022年度高校思想政治理论课教师研究专项一般项目立项结果一览表</a><span class="ds">259 KB</span><a class="dl" href="assets/kygzt/p03_29.pdf" download="4.  2022年度高校思想政治理论课教师研究专项一般项目立项结果一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_30.pdf" target="_blank" rel="noopener" title="5.  2022年度教育部哲学社会科学研究重大课题攻关项目立项一览表">5.  2022年度教育部哲学社会科学研究重大课题攻关项目立项一览表</a><span class="ds">160 KB</span><a class="dl" href="assets/kygzt/p03_30.pdf" download="5.  2022年度教育部哲学社会科学研究重大课题攻关项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_31.pdf" target="_blank" rel="noopener" title="6.  2022年度教育部哲学社会科学研究后期资助项目立项一览表">6.  2022年度教育部哲学社会科学研究后期资助项目立项一览表</a><span class="ds">375 KB</span><a class="dl" href="assets/kygzt/p03_31.pdf" download="6.  2022年度教育部哲学社会科学研究后期资助项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_32.pdf" target="_blank" rel="noopener" title="2023年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表">2023年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表</a><span class="ds">134 KB</span><a class="dl" href="assets/kygzt/p03_32.pdf" download="2023年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_33.pdf" target="_blank" rel="noopener" title="2023年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表">2023年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表</a><span class="ds">248 KB</span><a class="dl" href="assets/kygzt/p03_33.pdf" download="2023年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_35.pdf" target="_blank" rel="noopener" title="2023年度教育部哲学社会科学研究后期资助项目立项一览表">2023年度教育部哲学社会科学研究后期资助项目立项一览表</a><span class="ds">226 KB</span><a class="dl" href="assets/kygzt/p03_35.pdf" download="2023年度教育部哲学社会科学研究后期资助项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_36.pdf" target="_blank" rel="noopener" title="2023年度高校思想政治理论课教师研究专项一般项目立项结果一览表">2023年度高校思想政治理论课教师研究专项一般项目立项结果一览表</a><span class="ds">260 KB</span><a class="dl" href="assets/kygzt/p03_36.pdf" download="2023年度高校思想政治理论课教师研究专项一般项目立项结果一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_37.pdf" target="_blank" rel="noopener" title="2024年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表">2024年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表</a><span class="ds">249 KB</span><a class="dl" href="assets/kygzt/p03_37.pdf" download="2024年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_38.pdf" target="_blank" rel="noopener" title="2024年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表">2024年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表</a><span class="ds">417 KB</span><a class="dl" href="assets/kygzt/p03_38.pdf" download="2024年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_40.pdf" target="_blank" rel="noopener" title="2024年度教育部哲学社会科学研究后期资助项目立项一览表">2024年度教育部哲学社会科学研究后期资助项目立项一览表</a><span class="ds">211 KB</span><a class="dl" href="assets/kygzt/p03_40.pdf" download="2024年度教育部哲学社会科学研究后期资助项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_41.pdf" target="_blank" rel="noopener" title="2024年度教育部哲学社会科学研究重大课题攻关项目立项一览表">2024年度教育部哲学社会科学研究重大课题攻关项目立项一览表</a><span class="ds">158 KB</span><a class="dl" href="assets/kygzt/p03_41.pdf" download="2024年度教育部哲学社会科学研究重大课题攻关项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_42.pdf" target="_blank" rel="noopener" title="2024年度高校思想政治理论课教师研究专项一般项目立项结果一览表">2024年度高校思想政治理论课教师研究专项一般项目立项结果一览表</a><span class="ds">239 KB</span><a class="dl" href="assets/kygzt/p03_42.pdf" download="2024年度高校思想政治理论课教师研究专项一般项目立项结果一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_43.pdf" target="_blank" rel="noopener" title="1.2025年度教育部哲学社会科学研究重大课题攻关项目立项一览表">1.2025年度教育部哲学社会科学研究重大课题攻关项目立项一览表</a><span class="ds">186 KB</span><a class="dl" href="assets/kygzt/p03_43.pdf" download="1.2025年度教育部哲学社会科学研究重大课题攻关项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_44.pdf" target="_blank" rel="noopener" title="2.2025年度教育部高校思想政治理论课教师研究专项重大课题攻关项目立项一览表">2.2025年度教育部高校思想政治理论课教师研究专项重大课题攻关项目立项一览表</a><span class="ds">105 KB</span><a class="dl" href="assets/kygzt/p03_44.pdf" download="2.2025年度教育部高校思想政治理论课教师研究专项重大课题攻关项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_45.pdf" target="_blank" rel="noopener" title="3. 2025年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表">3. 2025年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表</a><span class="ds">881 KB</span><a class="dl" href="assets/kygzt/p03_45.pdf" download="3. 2025年度教育部人文社会科学研究规划基金、青年基金、自筹经费项目立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_46.pdf" target="_blank" rel="noopener" title="4. 2025年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表">4. 2025年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表</a><span class="ds">145 KB</span><a class="dl" href="assets/kygzt/p03_46.pdf" download="4. 2025年度教育部人文社会科学研究专项任务项目（中国特色社会主义理论体系研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_47.pdf" target="_blank" rel="noopener" title="5.2025年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表">5.2025年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表</a><span class="ds">264 KB</span><a class="dl" href="assets/kygzt/p03_47.pdf" download="5.2025年度教育部人文社会科学研究专项任务项目（高校辅导员研究）立项一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_48.pdf" target="_blank" rel="noopener" title="6.  2025年度高校思想政治理论课教师研究专项一般项目立项结果一览表">6.  2025年度高校思想政治理论课教师研究专项一般项目立项结果一览表</a><span class="ds">241 KB</span><a class="dl" href="assets/kygzt/p03_48.pdf" download="6.  2025年度高校思想政治理论课教师研究专项一般项目立项结果一览表.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p03_49.pdf" target="_blank" rel="noopener" title="燕海南_B表_教育部2026年人文社科一般项目申请评审书">燕海南_B表_教育部2026年人文社科一般项目申请评审书</a><span class="ds">2.3 MB</span><a class="dl" href="assets/kygzt/p03_49.pdf" download="燕海南_B表_教育部2026年人文社科一般项目申请评审书.pdf">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p03_50.doc" target="_blank" rel="noopener" title="燕海南_教育部2026年人文社科一般项目申请评审书">燕海南_教育部2026年人文社科一般项目申请评审书</a><span class="ds">4.7 MB</span><a class="dl" href="assets/kygzt/p03_50.doc" download="燕海南_教育部2026年人文社科一般项目申请评审书.doc">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p03_51.pdf" target="_blank" rel="noopener" title="申请评审书填报说明及注意事项（一般项目）2026">申请评审书填报说明及注意事项（一般项目）2026</a><span class="ds">645 KB</span><a class="dl" href="assets/kygzt/p03_51.pdf" download="申请评审书填报说明及注意事项（一般项目）2026.doc">下载</a></li>
+            <li><span class="dtag">PPTX</span><a class="t" href="assets/kygzt/p03_52.pdf" target="_blank" rel="noopener" title="申报书框架">申报书框架</a><span class="ds">204 KB</span><a class="dl" href="assets/kygzt/p03_52.pdf" download="申报书框架.pptx">下载</a></li>
+            <li><span class="dtag">PPTX</span><a class="t" href="assets/kygzt/p03_53.pdf" target="_blank" rel="noopener" title="申报书框架图">申报书框架图</a><span class="ds">267 KB</span><a class="dl" href="assets/kygzt/p03_53.pdf" download="申报书框架图.pptx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p03_54.pdf" target="_blank" rel="noopener" title="申报书草稿">申报书草稿</a><span class="ds">124 KB</span><a class="dl" href="assets/kygzt/p03_54.pdf" download="申报书草稿.docx">下载</a></li></ul></details>
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 无锡哲社科课题</h3><span class="state s-co">1 份文书</span></header>
+          <p class="note">完整档案 16 个文件 / 6.3 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p04_01.pdf" target="_blank" rel="noopener" title="申报书草稿">申报书草稿</a><span class="ds">345 KB</span><a class="dl" href="assets/kygzt/p04_01.pdf" download="申报书草稿.docx">下载</a></li>
+          </ul>
+          
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 江苏省社科</h3><span class="state s-co">6 份文书</span></header>
+          <p class="note">完整档案 7 个文件 / 4.1 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">XLSX</span><a class="t" href="assets/kygzt/p05_01.pdf" target="_blank" rel="noopener" title="2023年江苏省社科基金年度项目立项名单">2023年江苏省社科基金年度项目立项名单</a><span class="ds">710 KB</span><a class="dl" href="assets/kygzt/p05_01.pdf" download="2023年江苏省社科基金年度项目立项名单.xlsx">下载</a></li>
+            <li><span class="dtag">XLSX</span><a class="t" href="assets/kygzt/p05_02.pdf" target="_blank" rel="noopener" title="2024年江苏省社科基金年度项目立项名单">2024年江苏省社科基金年度项目立项名单</a><span class="ds">686 KB</span><a class="dl" href="assets/kygzt/p05_02.pdf" download="2024年江苏省社科基金年度项目立项名单.xlsx">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p05_03.pdf" target="_blank" rel="noopener" title="2025年江苏省社科基金年度项目立项名单">2025年江苏省社科基金年度项目立项名单</a><span class="ds">680 KB</span><a class="dl" href="assets/kygzt/p05_03.pdf" download="2025年江苏省社科基金年度项目立项名单.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p05_04.pdf" target="_blank" rel="noopener" title="数智赋能大运河江苏段历史街区“空间-社会”韧性评估研究申请书">数智赋能大运河江苏段历史街区“空间-社会”韧性评估研究申请书</a><span class="ds">373 KB</span><a class="dl" href="assets/kygzt/p05_04.pdf" download="数智赋能大运河江苏段历史街区“空间-社会”韧性评估研究申请书.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p05_05.pdf" target="_blank" rel="noopener" title="数智赋能大运河江苏段历史街区“空间-社会”韧性评估研究论证活页">数智赋能大运河江苏段历史街区“空间-社会”韧性评估研究论证活页</a><span class="ds">191 KB</span><a class="dl" href="assets/kygzt/p05_05.pdf" download="数智赋能大运河江苏段历史街区“空间-社会”韧性评估研究论证活页.docx">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p05_06.pdf" target="_blank" rel="noopener" title="汪睿_0626论证活页">汪睿_0626论证活页</a><span class="ds">1.9 MB</span><a class="dl" href="assets/kygzt/p05_06.pdf" download="汪睿_0626论证活页.pdf">下载</a></li>
+          </ul>
+          
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 江苏省科技智库计划项目</h3><span class="state s-co">4 份文书</span></header>
+          <p class="note">完整档案 8 个文件 / 1.5 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p06_01.pdf" target="_blank" rel="noopener" title="2025年江苏省科技智库计划（青年）项目拟立项项目公示名单">2025年江苏省科技智库计划（青年）项目拟立项项目公示名单</a><span class="ds">587 KB</span><a class="dl" href="assets/kygzt/p06_01.pdf" download="2025年江苏省科技智库计划（青年）项目拟立项项目公示名单.docx">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p06_02.pdf" target="_blank" rel="noopener" title="关于申报2026年度江苏省科技智库计划项目的通知">关于申报2026年度江苏省科技智库计划项目的通知</a><span class="ds">344 KB</span><a class="dl" href="assets/kygzt/p06_02.pdf" download="关于申报2026年度江苏省科技智库计划项目的通知.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p06_03.pdf" target="_blank" rel="noopener" title="模板下载">模板下载</a><span class="ds">133 KB</span><a class="dl" href="assets/kygzt/p06_03.pdf" download="模板下载.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p06_04.pdf" target="_blank" rel="noopener" title="附件1：2026年度江苏省科技智库计划（课题研究类）项目申报指南">附件1：2026年度江苏省科技智库计划（课题研究类）项目申报指南</a><span class="ds">203 KB</span><a class="dl" href="assets/kygzt/p06_04.pdf" download="附件1：2026年度江苏省科技智库计划（课题研究类）项目申报指南.docx">下载</a></li>
+          </ul>
+          
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 江苏省自然科学基金</h3><span class="state s-co">14 份文书</span></header>
+          <p class="note">完整档案 75 个文件 / 253.3 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p07_03.pdf" target="_blank" rel="noopener" title="2026年度省基础研究计划项目指南">2026年度省基础研究计划项目指南</a><span class="ds">646 KB</span><a class="dl" href="assets/kygzt/p07_03.pdf" download="2026年度省基础研究计划项目指南.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p07_04.pdf" target="_blank" rel="noopener" title="SBK20260402560申报书">SBK20260402560申报书</a><span class="ds">1.7 MB</span><a class="dl" href="assets/kygzt/p07_04.pdf" download="SBK20260402560申报书.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p07_05.pdf" target="_blank" rel="noopener" title="V4_燕海南_2026年基础研究-青年基金项目申报书模板">V4_燕海南_2026年基础研究-青年基金项目申报书模板</a><span class="ds">1.3 MB</span><a class="dl" href="assets/kygzt/p07_05.pdf" download="V4_燕海南_2026年基础研究-青年基金项目申报书模板.docx">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p07_06.pdf" target="_blank" rel="noopener" title="V4_燕海南_2026年基础研究-青年基金项目申报书模板">V4_燕海南_2026年基础研究-青年基金项目申报书模板</a><span class="ds">1.7 MB</span><a class="dl" href="assets/kygzt/p07_06.pdf" download="V4_燕海南_2026年基础研究-青年基金项目申报书模板.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p07_07.pdf" target="_blank" rel="noopener" title="关于预申报2026年度江苏省基础研究计划项目的通知">关于预申报2026年度江苏省基础研究计划项目的通知</a><span class="ds">298 KB</span><a class="dl" href="assets/kygzt/p07_07.pdf" download="关于预申报2026年度江苏省基础研究计划项目的通知.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p07_08.pdf" target="_blank" rel="noopener" title="燕海南_2026年基础研究-青年基金项目申报书模板">燕海南_2026年基础研究-青年基金项目申报书模板</a><span class="ds">724 KB</span><a class="dl" href="assets/kygzt/p07_08.pdf" download="燕海南_2026年基础研究-青年基金项目申报书模板.docx">下载</a></li>
+          </ul>
+          <details class="more-docs"><summary>展开其余 8 份文书</summary><ul class="dfiles">
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p07_09.pdf" target="_blank" rel="noopener" title="SBK20260402560申报书">SBK20260402560申报书</a><span class="ds">2.4 MB</span><a class="dl" href="assets/kygzt/p07_09.pdf" download="SBK20260402560申报书.pdf">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p07_10.pdf" target="_blank" rel="noopener" title="SBK20260402560申报书">SBK20260402560申报书</a><span class="ds">2.5 MB</span><a class="dl" href="assets/kygzt/p07_10.pdf" download="SBK20260402560申报书.pdf">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p07_11.pdf" target="_blank" rel="noopener" title="申报书草稿">申报书草稿</a><span class="ds">256 KB</span><a class="dl" href="assets/kygzt/p07_11.pdf" download="申报书草稿.docx">下载</a></li>
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p07_12.pdf" target="_blank" rel="noopener" title="附件1 关于印发《2026年度省基础研究计划项目指南》及组织申报项目的通知(5)">附件1 关于印发《2026年度省基础研究计划项目指南》及组织申报项目的通知(5)</a><span class="ds">624 KB</span><a class="dl" href="assets/kygzt/p07_12.pdf" download="附件1 关于印发《2026年度省基础研究计划项目指南》及组织申报项目的通知(5).pdf">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p07_13.pdf" target="_blank" rel="noopener" title="附件7 江苏省自然科学基金项目推荐函及清单">附件7 江苏省自然科学基金项目推荐函及清单</a><span class="ds">205 KB</span><a class="dl" href="assets/kygzt/p07_13.pdf" download="附件7 江苏省自然科学基金项目推荐函及清单.doc">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p07_14.pdf" target="_blank" rel="noopener" title="附件7 江苏省自然科学基金项目推荐函及清单_燕海南">附件7 江苏省自然科学基金项目推荐函及清单_燕海南</a><span class="ds">201 KB</span><a class="dl" href="assets/kygzt/p07_14.pdf" download="附件7 江苏省自然科学基金项目推荐函及清单_燕海南.doc">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p07_15.pdf" target="_blank" rel="noopener" title="2026年基础研究重点项目申报书模版">2026年基础研究重点项目申报书模版</a><span class="ds">465 KB</span><a class="dl" href="assets/kygzt/p07_15.pdf" download="2026年基础研究重点项目申报书模版.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p07_16.pdf" target="_blank" rel="noopener" title="2026年非共识项目申报书模板">2026年非共识项目申报书模板</a><span class="ds">452 KB</span><a class="dl" href="assets/kygzt/p07_16.pdf" download="2026年非共识项目申报书模板.docx">下载</a></li></ul></details>
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 科协青年人才托举</h3><span class="state s-co">1 份文书</span></header>
+          <p class="note">完整档案 2 个文件 / 583 KB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">PDF</span><a class="t" href="assets/kygzt/p08_01.pdf" target="_blank" rel="noopener" title="关于开展2026年省市科技人才托举工程申报推荐工作的通知">关于开展2026年省市科技人才托举工程申报推荐工作的通知</a><span class="ds">331 KB</span><a class="dl" href="assets/kygzt/p08_01.pdf" download="关于开展2026年省市科技人才托举工程申报推荐工作的通知.pdf">下载</a></li>
+          </ul>
+          
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026 高校哲社科研究项目</h3><span class="state s-co">5 份文书</span></header>
+          <p class="note">完整档案 10 个文件 / 2.3 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p09_01.pdf" target="_blank" rel="noopener" title="附件1.思政重大项目选题指南">附件1.思政重大项目选题指南</a><span class="ds">116 KB</span><a class="dl" href="assets/kygzt/p09_01.pdf" download="附件1.思政重大项目选题指南.doc">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p09_02.pdf" target="_blank" rel="noopener" title="附件4.江苏高校哲学社会科学研究项目课题论证活页">附件4.江苏高校哲学社会科学研究项目课题论证活页</a><span class="ds">317 KB</span><a class="dl" href="assets/kygzt/p09_02.pdf" download="附件4.江苏高校哲学社会科学研究项目课题论证活页.doc">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p09_03.pdf" target="_blank" rel="noopener" title="附件5.江苏高校哲学社会科学研究重大项目申请书">附件5.江苏高校哲学社会科学研究重大项目申请书</a><span class="ds">366 KB</span><a class="dl" href="assets/kygzt/p09_03.pdf" download="附件5.江苏高校哲学社会科学研究重大项目申请书.doc">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p09_04.pdf" target="_blank" rel="noopener" title="附件6.江苏高校哲学社会科学研究一般项目申请书">附件6.江苏高校哲学社会科学研究一般项目申请书</a><span class="ds">340 KB</span><a class="dl" href="assets/kygzt/p09_04.pdf" download="附件6.江苏高校哲学社会科学研究一般项目申请书.docx">下载</a></li>
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p09_05.pdf" target="_blank" rel="noopener" title="校内通知-关于做好2026年度高校哲学社会科学研究项目申报工作的通知">校内通知-关于做好2026年度高校哲学社会科学研究项目申报工作的通知</a><span class="ds">258 KB</span><a class="dl" href="assets/kygzt/p09_05.pdf" download="校内通知-关于做好2026年度高校哲学社会科学研究项目申报工作的通知.doc">下载</a></li>
+          </ul>
+          
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026同济大学教育部高密度人居环境实验室</h3><span class="state s-co">0 份文书</span></header>
+          <p class="note">完整档案 1 个文件 / 1.6 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            
+          </ul>
+          
+        </article>
+<article class="pcard libproj">
+          <header><h3>2026贵州省社科项目</h3><span class="state s-co">4 份文书</span></header>
+          <p class="note">完整档案 9 个文件 / 6.2 MB（含参考文献、图片与设计源文件，未上传）</p>
+          <ul class="dfiles">
+            <li><span class="dtag">DOC</span><a class="t" href="assets/kygzt/p11_01.pdf" target="_blank" rel="noopener" title="1.贵州省2026年哲学社会科学规划年度课题指南">1.贵州省2026年哲学社会科学规划年度课题指南</a><span class="ds">450 KB</span><a class="dl" href="assets/kygzt/p11_01.pdf" download="1.贵州省2026年哲学社会科学规划年度课题指南.doc">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p11_02.pdf" target="_blank" rel="noopener" title="2.贵州省2026年哲学社会科学规划年度课题申请书">2.贵州省2026年哲学社会科学规划年度课题申请书</a><span class="ds">554 KB</span><a class="dl" href="assets/kygzt/p11_02.pdf" download="2.贵州省2026年哲学社会科学规划年度课题申请书.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p11_03.pdf" target="_blank" rel="noopener" title="3.贵州省2026年哲学社会科学规划年度课题论证活页">3.贵州省2026年哲学社会科学规划年度课题论证活页</a><span class="ds">236 KB</span><a class="dl" href="assets/kygzt/p11_03.pdf" download="3.贵州省2026年哲学社会科学规划年度课题论证活页.docx">下载</a></li>
+            <li><span class="dtag">DOCX</span><a class="t" href="assets/kygzt/p11_04.pdf" target="_blank" rel="noopener" title="申报书初稿_0825">申报书初稿_0825</a><span class="ds">599 KB</span><a class="dl" href="assets/kygzt/p11_04.pdf" download="申报书初稿_0825.docx">下载</a></li>
+          </ul>
+          
+        </article>
+        </div>
+      </div>
+      </div>
+    </section>
+
   </div>
 </main>
 
