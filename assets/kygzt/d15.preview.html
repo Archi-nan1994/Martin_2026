@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>数字化与 AI 主题深度分析报告 · 预览</title>
+<style>
+:root{--ink:#182b46;--ink2:#3c4a5a;--line:#e2ddd2;--bg:#f7f5f0;--amber:#cf5b28}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.85 "Songti SC","Noto Serif SC",Georgia,serif}
+.bar{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:14px;padding:12px 22px;background:#182b46;color:#fff;font:14px/1.4 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.bar .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.92}
+.bar a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:8px;padding:6px 12px;font-size:13px;white-space:nowrap}
+.bar a:hover{background:rgba(255,255,255,.14)}
+.wrap{max-width:960px;margin:0 auto;padding:38px 26px 80px;background:#fff;min-height:100vh;box-shadow:0 0 60px -40px rgba(0,0,0,.4)}
+h1{font-size:26px;line-height:1.5;margin:0 0 6px}
+.meta{font:12.5px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#8a8478;margin-bottom:26px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px;color:var(--ink2)}
+ul,ol{margin:0 0 16px;padding-left:22px;color:var(--ink2)}
+li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font:13px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;margin:12px 0 24px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#f3f0e9;font-weight:600;position:sticky;top:52px}
+tr:nth-child(even) td{background:#fbfaf7}
+.note{font:12.5px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#8a8478;background:#f7f5f0;border-left:3px solid var(--amber);padding:10px 14px;margin:14px 0}
+code{background:#f3f0e9;padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:#f7f5f0;padding:14px;overflow:auto;font-size:12.5px;border-radius:8px}
+img{max-width:100%}
+.tbl-wrap{overflow:auto;max-height:78vh;border:1px solid var(--line);border-radius:8px;margin:12px 0 22px}
+.tbl-wrap table{margin:0}
+</style></head><body>
+<div class="bar"><span class="t">数字化与 AI 主题深度分析报告</span><a href="d15.md" download="数字化与AI主题深度分析报告.md">下载原文件</a></div>
+<div class="wrap"><h1>数字化与 AI 主题深度分析报告</h1><div class="meta">24 KB · 2026-12-18 · MD</div><h1>数字化与AI主题深度分析报告</h1>
+<h1>npj Heritage Science 近五年"数字化、人工智能与信息技术"主题深度分析报告</h1>
+<blockquote>
+<p>分析对象：近五年（2021-10-22 ～ 2026-10-22）npj Heritage Science 中主类归属"数字化、人工智能与信息技术"的 <strong>548 篇</strong>研究论文与综述
+方法：全部论文基于已抓取的<strong>全文</strong>（非摘要）进行子主题细分与结构化抽取；代表性论文经人工精读全文摘录后逐篇四维剖析
+报告日期：2026-10-23</p>
+</blockquote>
+<hr />
+<h2>一、数据与方法说明</h2>
+<ul>
+<li><strong>论文筛选</strong>：在前一阶段全刊主题分类（10 大类、基于全文的多标签规则分类）基础上，取主类 = "数字化、人工智能与信息技术"的 548 篇。</li>
+<li><strong>子主题细分</strong>：基于全文关键词计分，将 548 篇细分为 9 个子主题（见下表）。</li>
+<li><strong>四维结构化抽取</strong>：对每篇全文按期刊标准章节（Abstract / Introduction / Methods / Results / Discussion / Conclusions）程序化抽取段落，形成逐篇结构化摘录库（附录文件 <code>npj_analysis/t5_digest.csv</code> / <code>t5_digest.json</code>，含 548 篇的标题、年份、子主题、摘要及背景/方法/结果/结论摘录）。</li>
+<li><strong>深度剖析</strong>：从各子主题中选取 14 篇结构完整、方法典型的代表性论文，由分析者基于全文摘录逐篇完成"研究背景与动机—研究目标—研究方法—研究结果与讨论"四维剖析（见第三节）；其中 5 篇代表性论文的 PDF 已下载至本地（见第六节）。</li>
+<li><strong>局限</strong>：子主题归属为规则方法，跨界论文存在相邻类目吸收现象；章节抽取依赖期刊版式，少量论文的"方法/结果"摘录可能不完整，深度剖析部分均以全文原文为准。</li>
+</ul>
+<h2>二、主题研究现状综述</h2>
+<h3>2.1 子主题构成（N=548）</h3>
+<table>
+<thead>
+<tr>
+<th>子主题</th>
+<th>篇数</th>
+<th>占比</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S2 深度学习与计算机视觉</td>
+<td>152</td>
+<td>27.7%</td>
+<td>文物图像分类/检测/分割、病害识别、图像修复、风格与作者归属识别</td>
+</tr>
+<tr>
+<td>S1 三维重建与数字化存档</td>
+<td>142</td>
+<td>25.9%</td>
+<td>激光扫描、摄影测量、点云处理、3D 建模、虚拟修复、数字孪生</td>
+</tr>
+<tr>
+<td>S5 VR/AR、元宇宙与数字展示</td>
+<td>52</td>
+<td>9.5%</td>
+<td>虚拟博物馆、沉浸式展陈、游戏化策展、元宇宙平台、观众体验研究</td>
+</tr>
+<tr>
+<td>S3 古文字与遗产文献智能处理</td>
+<td>51</td>
+<td>9.3%</td>
+<td>甲骨文/东巴文/满文/水书等识别，古籍 OCR，碑刻检测，低资源文字计算</td>
+</tr>
+<tr>
+<td>S9 数据平台、标准与开放科学</td>
+<td>45</td>
+<td>8.2%</td>
+<td>遗产数据库、知识组织标准、监测传感网络、数字化工作流</td>
+</tr>
+<tr>
+<td>S7 生成式 AI、大模型与知识组织</td>
+<td>42</td>
+<td>7.7%</td>
+<td>Stable Diffusion/LLM 应用、知识图谱、多模态大模型评测、智能问答</td>
+</tr>
+<tr>
+<td>S4 GIS、遥感与空间分析</td>
+<td>38</td>
+<td>6.9%</td>
+<td>遗址空间分布与预测、遗产廊道、景观格局、卫星/UAV 遥感</td>
+</tr>
+<tr>
+<td>S6 HBIM、监测与数字孪生</td>
+<td>15</td>
+<td>2.7%</td>
+<td>Scan-to-BIM 流程、历史建筑信息管理、结构与环境监测</td>
+</tr>
+<tr>
+<td>S8 非物质文化遗产数字化</td>
+<td>5</td>
+<td>0.9%</td>
+<td>传统技艺/舞蹈的动作捕捉与交互式数字保护（另有部分计入 S5/S2）</td>
+</tr>
+<tr>
+<td>其他/综合</td>
+<td>6</td>
+<td>1.1%</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 年度演变</h3>
+<table>
+<thead>
+<tr>
+<th>子主题</th>
+<th>2022</th>
+<th>2023</th>
+<th>2024</th>
+<th>2025</th>
+<th>2026*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深度学习与计算机视觉</td>
+<td>5</td>
+<td>11</td>
+<td>33</td>
+<td>48</td>
+<td>53</td>
+</tr>
+<tr>
+<td>三维重建与数字化存档</td>
+<td>13</td>
+<td>19</td>
+<td>29</td>
+<td>39</td>
+<td>42</td>
+</tr>
+<tr>
+<td>VR/AR 与元宇宙</td>
+<td>9</td>
+<td>—</td>
+<td>11</td>
+<td>12</td>
+<td>20</td>
+</tr>
+<tr>
+<td>古文字与遗产文献智能处理</td>
+<td>—</td>
+<td>—</td>
+<td>7</td>
+<td>17</td>
+<td>27</td>
+</tr>
+<tr>
+<td>数据平台与开放科学</td>
+<td>4</td>
+<td>1</td>
+<td>7</td>
+<td>8</td>
+<td>25</td>
+</tr>
+<tr>
+<td>生成式 AI 与知识组织</td>
+<td>—</td>
+<td>6</td>
+<td>4</td>
+<td>17</td>
+<td>15</td>
+</tr>
+<tr>
+<td>GIS 与遥感</td>
+<td>—</td>
+<td>4</td>
+<td>8</td>
+<td>7</td>
+<td>16</td>
+</tr>
+<tr>
+<td>HBIM 与监测</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>非遗数字化</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>2</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>\* 2026 年为 1–10 月部分年份；2021 年仅 7 篇（10–12 月），不列入。</p>
+<p><strong>现状要点：</strong></p>
+<ol>
+<li><strong>"视觉智能 + 三维建模"双轮驱动</strong>：深度学习 CV（27.7%）与三维重建（25.9%）合计过半，是遗产数字化的两大技术底座；前者解决"看懂遗产"（识别、检测、病害诊断），后者解决"留住遗产"（记录、存档、虚拟复原）。</li>
+<li><strong>古文字计算是最快增长极</strong>：甲骨文等古文字识别论文从 2023 年几乎为零增长到 2026 年前 10 个月的 27 篇，自监督学习、小样本识别、多模态大模型评测成为标配方法，已形成明显的"甲骨文信息处理"研究集群。</li>
+<li><strong>生成式 AI 于 2025 年集中爆发</strong>：Stable Diffusion 立面生成、LLM 遗产分类、知识图谱问答等 2025–2026 年合计 32 篇，占该子主题五年总量的 76%，标志遗产研究正从"感知智能"迈向"生成智能"。</li>
+<li><strong>应用端（VR/元宇宙/数字展示）持续扩张</strong>，2026 年明显放量，且与游戏化、情感设计、观众行为研究结合，呈现"技术+体验+传播"一体化趋势。</li>
+</ol>
+<hr />
+<h2>三、代表性论文四维深度剖析（14 篇）</h2>
+<h3>3.1 深度学习与计算机视觉</h3>
+<p><strong>论文 1：Discerning the painter's hand: machine learning on surface topography（2021）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：绘画归属鉴定长期依赖鉴赏家主观判断（connoisseurship），既有 ML 研究多基于高清照片，易受题材内容干扰。</li>
+<li><strong>研究目标</strong>：验证仅基于颜料表面三维形貌（笔触微结构）的机器学习能否实现可靠的画家归属判别。</li>
+<li><strong>研究方法</strong>：受控实验设计——由美术学生按同一题材绘制画作，用彩色共焦光学轮廓仪采集表面高度数据；将表面切分为 0.5–60 mm 的虚拟图块，训练 100 个 CNN 组成的集成模型进行归属分类，并以四位风格相近画家的作品为测试集。</li>
+<li><strong>结果与讨论</strong>：整体归属准确率达 60–96%（10 mm 图块上 96.1%，远超 25% 的随机基线），约为基于彩色图像 CNN 的两倍精度；最小尺度（单笔触及以下）信号最具判别力。局限：受控样本来自学生画作而非历史真迹，向真实馆藏外推尚需验证；该思路为技术艺术史提供了"无意风格"量化新路径。</li>
+</ul>
+<p><strong>论文 2：Ancient mural segmentation based on a deep separable convolution network（2022）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：古代壁画历经残损，传统分割方法目标边界模糊、效率低，制约壁画内容的数字化提取。</li>
+<li><strong>研究目标</strong>：构建兼顾精度与轻量化的壁画图像语义分割模型。</li>
+<li><strong>研究方法</strong>：将深度可分离卷积的 MobileNetV2 作为骨干嵌入金字塔场景解析网络 PSPNet（PSP-M），利用空洞卷积扩大感受野；与 Xception、VGG19、ResNet50、InceptionV3 等常规模型对比参数量与分割性能。</li>
+<li><strong>结果与讨论</strong>：轻量化结构显著降低参数量并提升特征提取效率，改善了壁画残损区域的分割边界质量。局限：实验围绕特定中国古壁画数据集，跨地域壁画风格的泛化未充分讨论；轻量化与分割精度存在权衡。</li>
+</ul>
+<p><strong>论文 3：Detecting oracle bone inscriptions via pseudo-category labels（2024）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：甲骨文拓片图像中划痕、裂纹等噪声区域与文字形态相似，现有深度检测模型易误检，制约甲骨著录自动化。</li>
+<li><strong>研究目标</strong>：在不显著增加模型规模的前提下提升甲骨文字检测精度。</li>
+<li><strong>研究方法</strong>：提出伪类别标签架构——新增预测单个甲骨字"伪类别"的子任务分支，以分类分支引导模型理解字形提示，并以融合方式将伪类别信息注入区域预测器；在挑战性数据集上与 UNet 等基线对比（模型规模限制在 10 MB 内以追求轻量化）。</li>
+<li><strong>结果与讨论</strong>：伪类别分支使 UNet 精度提升约 4 个百分点；方法作为即插即用模块具有迁移性。局限：伪类别本身依赖先验聚类质量；对极端残损字的检测仍是难点。</li>
+</ul>
+<p><strong>论文 4：OBI-CMF: Self-supervised learning with contrastive masked frequency modeling for oracle bone inscription recognition（2025）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：甲骨文图像噪声强、类内差异大，监督学习依赖大量标注，而甲骨标注专家稀缺。</li>
+<li><strong>研究目标</strong>：以自监督预训练降低对标注数据的依赖并提升识别鲁棒性。</li>
+<li><strong>研究方法</strong>：对比掩码频率建模（OBI-CMF）——预训练阶段进行视图的频率域增广（高/低频分解），双分支学生-教师网络同时重建频率域像素值与空间域 HOG 特征，辅以对比学习区分类内变体；再于下游识别任务微调。</li>
+<li><strong>结果与讨论</strong>：频域-空域互监督显著抑制噪声干扰，多条件下识别精度与鲁棒性优于有监督基线。局限：预训练计算成本较高；方法目前针对甲骨字形，向其他古文字体系迁移需重新验证。</li>
+</ul>
+<h3>3.2 三维重建与数字化存档</h3>
+<p><strong>论文 5：Combination of terrestrial laser scanning and UAV photogrammetry for 3D modelling and degradation assessment… St. Adalbert Church in Gdansk（2023）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：数百年历史的教堂面临人为疏忽、气候变化与自然灾害的劣化威胁，需要精确三维档案支撑保护决策。</li>
+<li><strong>研究目标</strong>：融合 TLS 与 UAV 摄影测量建立高精度 3D 模型/HBIM，并提出基于光照分析的劣化评估方法。</li>
+<li><strong>研究方法</strong>：TLS 获取激光反射强度数据、UAV 摄影测量获取 RGB 影像，融合建模后在 Autodesk Revit 中生成 HBIM；基于模型开展二分二至日日照分析（ArcMap），结合反射特性与影像评估立面劣化。</li>
+<li><strong>结果与讨论</strong>：证实 TLS 与 UAV 数据互补聚合优于任一单一手段；北面立面全年无直射光、以散射光为主，与潮湿劣化分布相关；HBIM 建成后普通用户亦可管理数据。局限：前期采集与建模对算力和操作技能要求高；光照-劣化关联为个案推断，需长期监测验证。</li>
+</ul>
+<p><strong>论文 6：Multiscale hierarchy denoising method for heritage building point cloud model noise removal（2025）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：点云采集不可避免引入多尺度噪声与离群点，通用单一滤波算法难以应对遗产建筑复杂结构。</li>
+<li><strong>研究目标</strong>：提出结构感知的多尺度分层点云去噪方法，提升遗产建筑点云质量。</li>
+<li><strong>研究方法</strong>：以中国古代官式建筑"大成殿"点云为对象，先按结构特征分层分割（CSF 布料模拟滤波区分地面点、直通滤波、坡度滤波），再对不同结构区域分别施加 DBSCAN 聚类、统计离群点剔除、双边滤波等差异化去噪算法。</li>
+<li><strong>结果与讨论</strong>：评价分析证实单一算法无法有效去除不同尺度噪声，"按结构区域选用算法"的策略显著提升了点云精度与质量。局限：分层依赖建筑结构先验，自动化程度有限；对非规则乡土建筑的适用性待验证。</li>
+</ul>
+<h3>3.3 VR/AR、元宇宙与数字展示</h3>
+<p><strong>论文 7：Design and implementation of a metaverse platform for traditional culture: the chime bells of Marquis Yi of Zeng（2022）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：曾侯乙编钟因不可再生性只能远观，观众无法深入理解其礼乐文化内涵；元宇宙相较 VR/AR 具有更强的社会交互属性。</li>
+<li><strong>研究目标</strong>：构建编钟元宇宙平台，提供高沉浸、强交互且支持多人协作的参观体验。</li>
+<li><strong>研究方法</strong>：激光扫描+摄影测量采集展品数据，3Ds Max/Maya/ZBrush/Substance Painter 建模，Unity 引擎集成；以 Oculus Quest 2 头显为载体，采用分布式虚拟现实（DVR）技术支持多人模式与语音交流；平台设主厅、数字音乐厅、历史厅与编钟互动体验厅。</li>
+<li><strong>结果与讨论</strong>：平台实现编钟虚拟演奏与多人协同游览，为礼乐器物类遗产的"可听化"传播提供了范式。局限：依赖 HMD 硬件门槛；体验效果的系统用户评估样本有限。</li>
+</ul>
+<p><strong>论文 8：Gamification of virtual museum curation: a case study of Chinese bronze wares（2024）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：传统博物馆图文/语音导览体验枯燥，青铜器等文物被玻璃隔离、无法触摸，观众学习动机不足。</li>
+<li><strong>研究目标</strong>：以游戏化策展提升观众对青铜器的主动探索与学习效果。</li>
+<li><strong>研究方法</strong>：Unity 构建虚拟博物馆（3 个漫游场景+3 个游戏场景），3D 激光扫描采集青铜器模型，HTC VIVE PRO 交互；邀请 40 名研究生（计算机 20、考古 19、化学 1）进行体验与问卷评估。</li>
+<li><strong>结果与讨论</strong>：游戏化设计显著提升参与者的探索意愿与知识获得感。局限：被试为高校研究生、样本同质性高且规模小；缺乏长期学习效果追踪与真实博物馆场景验证。</li>
+</ul>
+<h3>3.4 生成式 AI、大模型与知识组织</h3>
+<p><strong>论文 9：Preserving architectural heritage in urban renewal: a stable diffusion model framework for automated historical facade generation（2025）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：城市更新中历史街区立面设计耗时且主观，GAN 类方法训练复杂、精度不足，Stable Diffusion 在历史街区场景的应用研究稀缺（提示词与训练参数难构建）。</li>
+<li><strong>研究目标</strong>：建立"扩散模型+专家系统"的历史立面自动生成框架，使生成结果符合街区历史风貌。</li>
+<li><strong>研究方法</strong>：采集目标街区立面图像并预处理，对立面构件打文本标签构建训练集；以 v1-5-pruned 为基础模型在 RTX 3090 上训练 6 个 LoRA 模型对比参数配置；专业提示词驱动生成。</li>
+<li><strong>结果与讨论</strong>：框架可生成与研究区域历史风貌一致的高保真立面图像，小样本训练能力优于 GAN；但扩散模型带来显著算力开销。局限：生成图像的真实性评价仍依赖专家主观评审；面向三维体量与城市尺度的扩展尚未解决。</li>
+</ul>
+<p><strong>论文 10：WuMKG: a Chinese painting and calligraphy multimodal knowledge graph（2024）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：中国书画藏品散布全球，线上数据库分散异构，知识难以组织利用；以吴门画派为切入。</li>
+<li><strong>研究目标</strong>：构建书画领域多模态知识图谱（WuMKG）及其实用框架与应用。</li>
+<li><strong>研究方法</strong>：基于 CIDOC-CRM 与"上海人名规范库"扩展设计书画本体；从互联网与专业书籍采集多模态数据，迭代式小样本标注微调完成实体抽取，并提出印章提取与题材提取方法将视觉信息转化为知识。</li>
+<li><strong>结果与讨论</strong>：小样本微调即在领域文本取得优良抽取性能（2× 训练集接近 3× 效果），显著降低标注成本；图谱支撑智能问答等应用。局限：图谱覆盖以吴门画派为主，跨画派扩展与知识更新机制待完善；图像端知识的自动校验仍是难点。</li>
+</ul>
+<p><strong>论文 11：Benchmarking the ancient books capability of multimodal large language models（2025）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：通用多模态大模型（MLLM）评测繁荣，但针对古籍（跨语言复杂、图文混合）的系统性能力评测缺失。</li>
+<li><strong>研究目标</strong>：提出古籍领域专用评测基准 BABMLLM，客观衡量 MLLM 处理古籍的多维能力。</li>
+<li><strong>研究方法</strong>：基准涵盖古籍翻译（文言→英文/白话，BLEU+CHRF 指标）、文字识别、图像描述与图文一致性判断四类任务，对多款主流 MLLM 系统评测。</li>
+<li><strong>结果与讨论</strong>：各模型在不同任务上能力差异显著，暴露了 MLLM 处理历史材料的固有短板；基准为古籍智能处理模型选型提供了依据。局限：评测集规模与语种覆盖仍有限；选择题式评测对深层理解能力的区分度不足。</li>
+</ul>
+<h3>3.5 HBIM、GIS 与非遗数字化</h3>
+<p><strong>论文 12：A HBIM pipeline for the conservation of large-scale architectural heritage: the city Walls of Pisa（2024）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：计划性预防保护优于事后补救，但大尺度线性遗产（城墙）难以在统一认知水平下建模。</li>
+<li><strong>研究目标</strong>：提出面向大尺度建筑遗产的 Scan-to-BIM 程序化流程，兼顾细节完备性与工程适应性。</li>
+<li><strong>研究方法</strong>：多源测量技术组合测绘比萨城墙，建立编码体系与构件级清单表（Inventory Form），生成保留外形、变形、病害与材料信息的 as-built 3D 模型。</li>
+<li><strong>结果与讨论</strong>：流程实现了跨机构（市政府、遗产保护局、教会机构、旅游合作社）数据共享与跟踪，支撑预防性保护。局限：多机构数据协调成本高；流程对人员测绘与建模能力依赖较强。</li>
+</ul>
+<p><strong>论文 13：Simulating urban evolution by H-GIS and H-BIM: a temporal and spatial study of Pingjiang map（2024）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：古地图编码了古代城市营建的政治策略与形态机制，但少有研究将其量化融入城市形态演变分析。</li>
+<li><strong>研究目标</strong>：以南宋《平江图》为核心，时空重建苏州在宋金战争后至今的城市演变。</li>
+<li><strong>研究方法</strong>：建立 H-GIS 苏州数据库与 H-BIM 模型，对碑刻地图（644 个要素：河道、桥梁、街道、寺观、衙署等）与南宋及当代苏州做定量与空间句法对比。</li>
+<li><strong>结果与讨论</strong>：提出《平江图》应为南宋初绍兴年间的战后城市蓝图（而非传统认为的绍定二年），揭示古地图作为"规划工具"的功能。局限：历史地图的地理配准精度受限；H-BIM 部分依赖文献推断重建。</li>
+</ul>
+<p><strong>论文 14：Pose-based embodied interaction for digital Dunhuang dance heritage（2026）</strong></p>
+<ul>
+<li><strong>背景与动机</strong>：敦煌舞等动态非遗的交互式数字保护远落后于静态遗产的成熟数字化流程。</li>
+<li><strong>研究目标</strong>：构建轻量级实时姿态识别交互系统，支撑敦煌舞学习与传播。</li>
+<li><strong>研究方法</strong>：构建约 1230 张标注图像的 5 种代表性舞姿数据集（含正误动作）；MediaPipe 提取骨骼关键点，系统对比 8 种机器学习算法（LR/KNN/SVM/RF/LDA/QDA/Bagging/Passive-Aggressive），80/20 分层划分；系统级验证交互体验。</li>
+<li><strong>结果与讨论</strong>：随机森林在正误二分类上达 98.5% 准确率、99.4% 召回率，多分类姿态识别超 97%，20–25 fps、延迟 \&lt;100 ms——证明经典集成学习可胜任曲线型舞姿的实时识别，无需重型深度学习模型。局限：数据集规模小、舞种单一；关键点提取受遮挡影响，复杂连贯舞段的时序建模是下一步方向。</li>
+</ul>
+<hr />
+<h2>四、对比分析：研究方法与结论的异同</h2>
+<h3>4.1 研究对象与数据来源</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>共同点</th>
+<th>差异</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据获取</td>
+<td>普遍采用非侵入式采集（扫描、摄影测量、公开数字影像）</td>
+<td>三维类用 TLS/UAV/激光扫描；视觉类用公开或自建图像集；古文字类高度依赖自建标注数据集（甲骨拓片、碑刻）</td>
+</tr>
+<tr>
+<td>研究对象</td>
+<td>以中国遗产对象为主（壁画、青铜器、编钟、甲骨、书画、古城）</td>
+<td>欧洲团队聚焦教堂/城墙等大尺度建成遗产（论文 5、12），中国团队偏器物与图像智能</td>
+</tr>
+</tbody>
+</table>
+<h3>4.2 方法设计谱系</h3>
+<ul>
+<li><strong>感知层方法</strong>（论文 1–4、14）：从"手工特征→CNN→轻量化网络→自监督/小样本"演进。论文 2 与 3 共同面对"轻量化约束"（10MB 级模型），论文 4 进一步以自监督摆脱标注依赖——三者构成清晰的"降本增效"技术线。</li>
+<li><strong>重建层方法</strong>（论文 5、6、12、13）：均为"多源数据融合→模型→应用"三段式；差异在于融合对象（TLS×UAV vs 多机构档案×测绘 vs 古地图×GIS）与落点（劣化评估、预防保护、城市史研究）。</li>
+<li><strong>生成与知识层方法</strong>（论文 9–11）：2024 年后兴起，共性是"领域知识工程+通用大模型微调/评测"；与感知层方法的差异在于产出从"识别结果"变为"生成内容与知识服务"。</li>
+<li><strong>体验层方法</strong>（论文 7、8、14）：共性是"三维资产+引擎（Unity）+头显交互"；评估方式从系统演示（论文 7）发展到小样本用户实验（论文 8）与算法-系统双重验证（论文 14），方法学严谨度逐年提升。</li>
+</ul>
+<h3>4.3 结论的异同</h3>
+<ul>
+<li><strong>一致结论</strong>：① 多源数据融合优于单一数据源（论文 5、6、12、13 一致）；② 轻量化/低成本方案足以胜任多数遗产任务（论文 2、3、14 一致）；③ 领域知识注入显著提升通用 AI 在遗产场景的表现（论文 3、9、10、11 一致）。</li>
+<li><strong>分歧与张力</strong>：深度模型 vs 经典机器学习——论文 14 证明小数据下随机森林优于深度学习路线，与论文 2、4 的深度模型路线形成方法论对照，提示"数据规模决定技术选型"；生成式方法的评价标准尚未统一（论文 9 依赖专家评审，论文 11 用自动指标），结论可比性受限。</li>
+</ul>
+<hr />
+<h2>五、研究趋势与不足</h2>
+<h3>5.1 五大趋势</h3>
+<ol>
+<li><strong>从监督到自监督/小样本</strong>：遗产标注数据稀缺倒逼方法演进，自监督预训练（OBI-CMF）、伪标签、小样本微调成为古文字与文物识别的主流解法。</li>
+<li><strong>从感知到生成</strong>：Stable Diffusion、LLM、知识图谱自 2024–2025 年集中进入遗产领域，研究产出从"检测报告"扩展为"设计方案与知识服务"。</li>
+<li><strong>轻量化与边缘部署</strong>：10MB 级检测模型、经典集成算法实时化，面向博物馆终端与移动端落地。</li>
+<li><strong>多模态融合与基准化</strong>：图文多模态知识图谱、古籍 MLLM 评测基准出现，领域开始建立标准化评测体系。</li>
+<li><strong>数字孪生与预防性保护闭环</strong>：HBIM+监测+管理流程打通，数字化从"存档"走向"决策支持"。</li>
+</ol>
+<h3>5.2 主要不足</h3>
+<ol>
+<li><strong>数据集碎片化</strong>：多数研究依赖一次性自建小数据集（数百至千余样本），缺乏公开基准与跨机构共享，结果难以复现与横向比较。</li>
+<li><strong>用户评估薄弱</strong>：VR/元宇宙类研究被试多为学生小样本（30–40 人）、短期体验，缺少真实场景与长期学习/传播效果的实证。</li>
+<li><strong>生成内容的评价与伦理缺位</strong>：AI 生成立面/修复方案的真实性、文化真实性（authenticity）评估尚无标准框架，知识产权与"数字赝品"风险鲜被讨论。</li>
+<li><strong>非遗动态遗产数字化滞后</strong>：非遗数字化仅占 0.9%，舞蹈/技艺的时序建模、动作语义理解刚起步。</li>
+<li><strong>技术与保护实践脱节</strong>：相当比例论文止步于算法精度指标，与保护师工作流、保护材料决策的衔接研究不足；跨学科团队（计算机+保护科学+人文）构成仍不平衡。</li>
+</ol>
+<hr />
+<h2>六、代表性论文 PDF 清单（已下载至本地）</h2>
+<p>保存目录：<code>E:\##文献分析\NPJ遗产科学\npj_analysis\pdfs\</code></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>标题</th>
+<th>作者</th>
+<th>年份</th>
+<th>来源</th>
+<th>文件名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Discerning the painter's hand: machine learning on surface topography</td>
+<td>Fangsong Ji, M. S. McMaster, Samuel Schwab, Kenneth D. Singer 等</td>
+<td>2021</td>
+<td>Heritage Science, DOI: 10.1186/s40494-021-00618-w</td>
+<td>s40494-021-00618-w.pdf</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Design and implementation of a metaverse platform for traditional culture: the chime bells of Marquis Yi of Zeng</td>
+<td>Lingyi Wu, Riji Yu, Wei Yi Su, Shishu Ye</td>
+<td>2022</td>
+<td>Heritage Science, DOI: 10.1186/s40494-022-00828-w</td>
+<td>s40494-022-00828-w.pdf</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Combination of terrestrial laser scanning and UAV photogrammetry for 3D modelling and degradation assessment of heritage building based on a lighting analysis: case study—St. Adalbert Church in Gdansk, Poland</td>
+<td>Paweł Tysiąc, Anna Sieńska, Marta Tarnowska, Piotr Kędziorski, Marcin Jagoda</td>
+<td>2023</td>
+<td>Heritage Science, DOI: 10.1186/s40494-023-00897-5</td>
+<td>s40494-023-00897-5.pdf</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Detecting oracle bone inscriptions via pseudo-category labels</td>
+<td>Xinran Fu, Rixin Zhou, Xi Yang, Chuntao Li</td>
+<td>2024</td>
+<td>Heritage Science, DOI: 10.1186/s40494-024-01221-5</td>
+<td>s40494-024-01221-5.pdf</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Preserving architectural heritage in urban renewal: a stable diffusion model framework for automated historical facade generation</td>
+<td>Zheyuan Kuang, Jiaxin Zhang, Yunqin Li, Tomohiro Fukuda</td>
+<td>2025</td>
+<td>npj Heritage Science, DOI: 10.1038/s40494-025-01826-4</td>
+<td>s40494-025-01826-4.pdf</td>
+</tr>
+</tbody>
+</table>
+<p>选篇逻辑：覆盖 2021–2025 五个年份与五个代表性子主题（深度学习 CV / 元宇宙展示 / 三维重建 / 古文字识别 / 生成式 AI），均为开放获取正版 PDF。</p>
+<h2>七、附录说明</h2>
+<ul>
+<li><code>npj_analysis/t5_digest.csv</code>（Excel 可读）/ <code>t5_digest.json</code>：548 篇论文逐篇结构化摘录（标题、年份、子主题、摘要、背景/方法/结果/讨论/结论段落），可供按子主题批量查阅每篇论文的四要素信息；</li>
+<li>分类与抽取脚本：<code>t5_extract.py</code>（可复跑）；</li>
+<li>5 篇 PDF 书目信息：<code>pdf_info.json</code>。</li>
+</ul></div>
+</body></html>
