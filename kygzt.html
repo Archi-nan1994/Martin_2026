@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科研工作台 · DHDR-Group</title>
+<meta name="description" content="数智人居设计与研究 · 个人科研工作台（加密栏目）">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="site.css">
+<style>
+/* ---------- 科研工作台 · 局部样式 ---------- */
+.hero.desk-hero{padding-bottom:8px}
+.desk-hero .hero-grid{align-items:start}
+.lock-card{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:30px 30px 26px; box-shadow:var(--shadow);
+}
+.lock-card .ic{
+  width:42px; height:42px; border-radius:12px; display:flex; align-items:center; justify-content:center;
+  background:rgba(24,43,70,.06); margin-bottom:16px;
+}
+.lock-card h2{font:600 19px/1.4 "Songti SC","Noto Serif SC",Georgia,serif; margin:0 0 6px}
+.lock-card p.hint{font-size:13px; color:var(--muted); margin:0 0 18px}
+.lock-row{display:flex; gap:10px}
+.lock-row input{
+  flex:1; min-width:0; height:44px; border:1px solid var(--line); border-radius:10px;
+  padding:0 14px; font:15px/1 inherit; font-family:inherit; color:var(--ink); background:#fff;
+  outline:none; transition:.18s;
+}
+.lock-row input:focus{border-color:var(--navy-2); box-shadow:0 0 0 3px rgba(34,64,95,.12)}
+.lock-row button{
+  height:44px; padding:0 22px; border:0; border-radius:10px; background:var(--navy); color:#fff;
+  font:500 14.5px/1 inherit; font-family:inherit; cursor:pointer; transition:.2s; white-space:nowrap;
+}
+.lock-row button:hover{background:var(--navy-2)}
+.lock-row button:disabled{opacity:.6; cursor:default}
+.lock-msg{font-size:12.5px; color:var(--amber); min-height:20px; margin-top:10px}
+.lock-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:14px; font-size:12px; color:var(--muted)}
+.shake{animation:shk .32s}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.unlocked{display:none; align-items:center; gap:10px; font-size:13.5px; color:var(--ink-2)}
+.unlocked b{color:var(--ink); font-weight:600}
+.unlocked .dot{width:8px; height:8px; border-radius:50%; background:#2f8f5b; flex:none}
+.linkbtn{border:0; background:none; color:var(--muted); font:inherit; font-size:12.5px; cursor:pointer; text-decoration:underline; text-underline-offset:3px}
+.linkbtn:hover{color:var(--amber)}
+
+/* 顶部数字条 */
+.desk-stats{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-top:6px}
+.desk-stats div{background:#fff; padding:20px 22px}
+.desk-stats b{display:block; font:700 28px/1.2 "Songti SC","Noto Serif SC",Georgia,serif; color:var(--navy); letter-spacing:.01em}
+.desk-stats small{font-size:12px; color:var(--muted); letter-spacing:.04em}
+
+/* 选题卡 */
+.picks{display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:18px}
+.pick{position:relative; background:#fff; border:1px solid var(--line); border-radius:16px; padding:24px 24px 20px; overflow:hidden}
+.pick::before{content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--line)}
+.pick.r1::before{background:var(--amber)}
+.pick .rank{font:italic 500 12px/1 Georgia,serif; letter-spacing:.12em; color:var(--muted)}
+.pick h3{font:600 17px/1.5 "Songti SC","Noto Serif SC",Georgia,serif; margin:10px 0 8px}
+.pick p{font-size:13.5px; color:var(--ink-2); line-height:1.82; margin:0}
+.pick .foot{display:flex; align-items:center; gap:10px; margin-top:14px; padding-top:12px; border-top:1px dashed var(--line); font-size:12px; color:var(--muted); flex-wrap:wrap}
+.stars{color:var(--amber); letter-spacing:2px; font-size:12.5px}
+.stars i{color:#ddd9d0; font-style:normal}
+
+/* 课题台账 */
+.tier{display:flex; align-items:center; gap:12px; margin:30px 0 14px}
+.tier:first-of-type{margin-top:0}
+.tier span{font:600 12.5px/1 "Songti SC","Noto Serif SC",Georgia,serif; letter-spacing:.14em; color:var(--navy); padding:6px 12px; border:1px solid rgba(24,43,70,.22); border-radius:6px; background:rgba(24,43,70,.04)}
+.tier::after{content:""; flex:1; height:1px; background:var(--line)}
+.tier em{font-style:normal; font-size:12px; color:var(--muted)}
+.pgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:16px}
+.pcard{background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; display:flex; flex-direction:column; transition:.22s}
+.pcard:hover{transform:translateY(-2px); box-shadow:0 22px 44px -32px rgba(18,21,26,.5)}
+.pcard header{display:flex; align-items:flex-start; gap:10px}
+.pcard h3{font-size:15.5px; line-height:1.55; margin:0; flex:1; font-weight:600}
+.state{font-size:11px; padding:3px 9px; border-radius:999px; white-space:nowrap; flex:none; margin-top:2px}
+.s-ok{background:rgba(47,143,91,.12); color:#2f8f5b}
+.s-warn{background:rgba(207,91,40,.12); color:var(--amber)}
+.s-draft{background:rgba(190,145,60,.16); color:#8a6522}
+.s-co{background:rgba(34,64,95,.1); color:var(--navy-2)}
+.pcard .topic{font-size:12.5px; color:var(--navy-2); line-height:1.7; margin:9px 0 0}
+.pcard .note{font-size:13px; color:var(--ink-2); line-height:1.8; margin:8px 0 0; flex:1}
+
+/* 期刊情报 */
+.jgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px}
+.jcard{background:#fff; border:1px solid var(--line); border-radius:16px; padding:26px 24px}
+.jcard .jname{font:700 20px/1.3 Georgia,"Songti SC",serif; color:var(--navy)}
+.jcard .jfull{font-size:12px; color:var(--muted); margin-top:4px}
+.jcard .jmeta{display:inline-block; font-size:11.5px; color:var(--amber); letter-spacing:.04em; margin:12px 0 14px; padding:3px 9px; border:1px solid rgba(207,91,40,.24); border-radius:6px}
+.jcard ul{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+.jcard li{position:relative; padding-left:16px; font-size:13px; color:var(--ink-2); line-height:1.78}
+.jcard li::before{content:""; position:absolute; left:0; top:.72em; width:5px; height:5px; border-radius:50%; background:var(--amber)}
+
+/* 专题 */
+.tgrid{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+.tcard{background:#fff; border:1px solid var(--line); border-radius:16px; padding:26px 24px}
+.tcard h3{font:600 17.5px/1.5 "Songti SC","Noto Serif SC",Georgia,serif; margin:0 0 6px}
+.tcard .tsub{font-size:12px; color:var(--amber); letter-spacing:.03em; margin-bottom:12px}
+.tcard p{font-size:13.5px; color:var(--ink-2); line-height:1.85; margin:0}
+
+.desk-note{margin-top:26px; font-size:12px; color:var(--muted); display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between}
+
+@media (max-width:980px){
+  .desk-stats{grid-template-columns:repeat(2,1fr)}
+  .jgrid,.tgrid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .lock-card{padding:24px 22px}
+  .lock-row{flex-direction:column}
+  .lock-row button{width:100%}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/nwzimg.wezhan.cn/contents/sitefiles2047/10235985/images/hsdr-logo-2.png" alt="数智人居设计与研究 HSDR" loading="lazy"></a>
+    <nav class="nav"><a href="index.html">首页</a><a href="ghcshsj.html">GH 参数化设计</a><a href="aiszjz.html">AI 数字建筑</a><a href="jzkyzt.html">建筑科研专题</a><a href="jzkyrm.html">建筑科研 1V1</a><a href="kygzt.html" class="active">科研工作台</a></nav>
+    <details class="mnav"><summary>菜单</summary><nav><a href="index.html">首页</a><a href="ghcshsj.html">GH 参数化设计</a><a href="aiszjz.html">AI 数字建筑</a><a href="jzkyzt.html">建筑科研专题</a><a href="jzkyrm.html">建筑科研 1V1</a><a href="kygzt.html">科研工作台</a></nav></details>
+  </div>
+</header>
+
+<main>
+  <section class="hero desk-hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Research Desk · 加密栏目</div>
+        <h1>科研工作台</h1>
+        <p class="lead">个人科研档案：纵向课题台账、选题论证、期刊情报与专题综述。内容以密码加密存储，仅授权访问。</p>
+      </div>
+      <div>
+        <div class="lock-card" id="lockCard">
+          <div class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#182b46" stroke-width="1.6" stroke-linecap="round">
+              <rect x="4" y="10" width="16" height="10" rx="2.4"></rect><path d="M8 10V7.5a4 4 0 0 1 8 0V10"></path>
+            </svg>
+          </div>
+          <h2>请输入访问密码</h2>
+          <p class="hint">内部研究档案，密码由作者管理。输入后可查看全部内容。</p>
+          <form id="lockForm" autocomplete="off">
+            <div class="lock-row">
+              <input id="pw" type="password" inputmode="numeric" placeholder="访问密码" aria-label="访问密码" autocomplete="current-password">
+              <button id="go" type="submit">进入</button>
+            </div>
+          </form>
+          <div class="lock-msg" id="msg"></div>
+          <div class="lock-foot">
+            <span>内容加密 · 不在源码中明文存放</span>
+            <span id="stateText">未解锁</span>
+          </div>
+        </div>
+        <div class="lock-card unlocked" id="unlockedBar" style="display:none">
+          <span class="dot"></span><span>已解锁 · <b>科研工作台</b></span>
+          <span style="margin-left:auto"><button class="linkbtn" id="lockBtn" type="button">退出</button></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="desk" hidden>
+    <section class="section">
+      <div class="wrap">
+        <div class="desk-stats" id="stats"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="sec-num">01</span><div class="sec-title">研究主线</div><div class="sec-en">Research Lines</div></div>
+        </div>
+        <div class="stages" id="lines"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="sec-num">02</span><div class="sec-title">选题论证</div><div class="sec-en">Topic Selection</div></div>
+          <p class="sec-desc">依据 2026 年 2,533 项立项数据、五年 14,372 条记录与三本期刊的发文结构，诊断原题并给出 5 个备选选题。</p>
+        </div>
+        <div class="picks" id="picks"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="sec-num">03</span><div class="sec-title">课题台账</div><div class="sec-en">Project Ledger</div></div>
+          <p class="sec-desc">11 项纵向课题，按国家级 / 省部级 / 市厅级 / 合作与人才分层，记录选题、材料状态与要点。</p>
+        </div>
+        <div id="projects"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="sec-num">04</span><div class="sec-title">期刊情报</div><div class="sec-en">Journal Intelligence</div></div>
+          <p class="sec-desc">三本期刊各看一件事：设计学科的国际前沿、遗产数字化的技术走向、人文社科整体的选题结构。</p>
+        </div>
+        <div class="jgrid" id="journals"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="sec-num">05</span><div class="sec-title">专题储备</div><div class="sec-en">Topic Reserves</div></div>
+        </div>
+        <div class="tgrid" id="topics"></div>
+        <div class="desk-note">
+          <span>更新于 <span id="upd"></span> · 内容加密存储，仅本页可解</span>
+          <span>如需修改内容或密码，请联系作者</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:22px"><img src="assets/nwzimg.wezhan.cn/contents/sitefiles2047/10235985/images/hsdr-logo-2.png" alt="数智人居设计与研究 HSDR" loading="lazy"></div>
+        <h4>联系我们</h4>
+        <div class="addr">
+          地址：江苏省无锡市滨湖区蠡湖大道1800号<br>
+          微信搜索：数智人居设计与研究<br>
+          B站搜索：数智人居设计与研究
+        </div>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <div class="foot-links">
+          <a href="index.html">首页</a>
+          <a href="ghcshsj.html">GH 参数化设计</a>
+          <a href="aiszjz.html">AI 数字建筑</a>
+          <a href="jzkyzt.html">建筑科研专题</a>
+          <a href="jzkyrm.html">建筑科研 1V1 辅导</a>
+          <a href="kygzt.html">科研工作台</a>
+        </div>
+      </div>
+      <div>
+        <div class="qr-one"><img src="assets/nwzimg.wezhan.cn/contents/sitefiles2047/10235985/images/wechat-official-qr.jpg" alt="数智人居设计与研究 微信公众号二维码" loading="lazy"><span>微信公众号</span></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Copyright 云犀设计 All Rights Reserved.</span>
+      <span>本网站由阿里云提供云计算及安全服务　Powered by CloudDream</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var PAYLOAD = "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";
+  var SALT = "e6f852e3b5ec96e9f34812c26d56907e";
+  var ITER = 210000;
+  var KEY_STORE = "dhdr_desk_pw";
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  function b64ToBytes(b64){
+    var bin = atob(b64), len = bin.length, out = new Uint8Array(len);
+    for(var i=0;i<len;i++){ out[i] = bin.charCodeAt(i); }
+    return out;
+  }
+  function hexToBytes(hex){
+    var out = new Uint8Array(hex.length/2);
+    for(var i=0;i<out.length;i++){ out[i] = parseInt(hex.substr(i*2,2),16); }
+    return out;
+  }
+  function esc(s){
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+
+  async function decrypt(pw){
+    if(!(window.crypto && window.crypto.subtle)) throw new Error("nosubtle");
+    var enc = new TextEncoder();
+    var base = await crypto.subtle.importKey("raw", enc.encode(pw), "PBKDF2", false, ["deriveKey"]);
+    var key = await crypto.subtle.deriveKey(
+      {name:"PBKDF2", salt: hexToBytes(SALT), iterations: ITER, hash:"SHA-256"},
+      base, {name:"AES-GCM", length:256}, false, ["decrypt"]
+    );
+    var raw = b64ToBytes(PAYLOAD);
+    var iv = raw.slice(0,12), ct = raw.slice(12);
+    var buf = await crypto.subtle.decrypt({name:"AES-GCM", iv:iv}, key, ct);
+    return JSON.parse(new TextDecoder().decode(buf));
+  }
+
+  function render(d){
+    $("upd").textContent = d.updated;
+
+    $("stats").innerHTML = d.stats.map(function(s){
+      return '<div><b>'+esc(s[0])+'</b><small>'+esc(s[1])+'</small></div>';
+    }).join("");
+
+    $("lines").innerHTML = d.lines.map(function(l){
+      return '<div class="stage"><span>'+esc(l[0])+'</span><b>'+esc(l[1])+'</b><i>'+esc(l[2])+'</i></div>';
+    }).join("");
+
+    $("picks").innerHTML = d.picks.map(function(p){
+      var stars = "";
+      for(var i=0;i<5;i++){ stars += i < p[3] ? "★" : "<i>★</i>"; }
+      return '<article class="pick '+p[1]+'">'
+        + '<div class="rank">'+esc(p[0])+'</div>'
+        + '<h3>'+esc(p[2])+'</h3>'
+        + '<p>'+esc(p[5])+'</p>'
+        + '<div class="foot"><span class="stars">'+stars+'</span><span>'+esc(p[4])+'</span></div>'
+        + '</article>';
+    }).join("");
+
+    $("projects").innerHTML = d.projects.map(function(g){
+      var n = g[1].length;
+      var head = '<div class="tier"><span>'+esc(g[0])+'</span><em>'+n+' 项</em></div>';
+      var cards = g[1].map(function(p){
+        var cls = {"ok":"s-ok","warn":"s-warn","draft":"s-draft","co":"s-co"}[p[1]] || "s-co";
+        return '<article class="pcard">'
+          + '<header><h3>'+esc(p[0])+'</h3><span class="state '+cls+'">'+esc(p[2])+'</span></header>'
+          + '<p class="topic">'+esc(p[3])+'</p>'
+          + '<p class="note">'+esc(p[4])+'</p>'
+          + '</article>';
+      }).join("");
+      return head + '<div class="pgrid">'+cards+'</div>';
+    }).join("");
+
+    $("journals").innerHTML = d.journals.map(function(j){
+      return '<article class="jcard">'
+        + '<div class="jname">'+esc(j[0])+'</div>'
+        + '<div class="jfull">'+esc(j[1])+'</div>'
+        + '<div class="jmeta">'+esc(j[2])+'</div>'
+        + '<ul>'+ j[3].map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("") +'</ul>'
+        + '</article>';
+    }).join("");
+
+    $("topics").innerHTML = d.topics.map(function(t){
+      return '<article class="tcard"><h3>'+esc(t[0])+'</h3><div class="tsub">'+esc(t[1])+'</div><p>'+esc(t[2])+'</p></article>';
+    }).join("");
+  }
+
+  function unlockUI(){
+    $("lockCard").style.display = "none";
+    $("unlockedBar").style.display = "flex";
+    $("desk").hidden = false;
+  }
+  function lockUI(){
+    $("lockCard").style.display = "";
+    $("unlockedBar").style.display = "none";
+    $("desk").hidden = true;
+    $("pw").value = "";
+    $("stateText").textContent = "未解锁";
+    try{ sessionStorage.removeItem(KEY_STORE); }catch(e){}
+  }
+
+  async function tryUnlock(pw, quiet){
+    var btn = $("go"), msg = $("msg");
+    if(!quiet){ btn.disabled = true; msg.textContent = "验证中…"; }
+    try{
+      var data = await decrypt(pw);
+      render(data);
+      unlockUI();
+      $("stateText").textContent = "已解锁";
+      try{ sessionStorage.setItem(KEY_STORE, pw); }catch(e){}
+      return true;
+    }catch(err){
+      if(!quiet){
+        msg.textContent = err && err.message === "nosubtle"
+          ? "当前环境不支持加密解密（需 https 访问）"
+          : "密码不正确，请重试";
+        var card = $("lockCard");
+        card.classList.remove("shake");
+        void card.offsetWidth;
+        card.classList.add("shake");
+      }
+      return false;
+    }finally{
+      if(!quiet){ btn.disabled = false; }
+    }
+  }
+
+  $("lockForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var v = $("pw").value.trim();
+    if(!v){ $("msg").textContent = "请输入密码"; return; }
+    tryUnlock(v, false).then(function(ok){ if(ok){ $("msg").textContent = ""; } });
+  });
+
+  $("lockBtn").addEventListener("click", function(){ lockUI(); });
+
+  var saved = null;
+  try{ saved = sessionStorage.getItem(KEY_STORE); }catch(e){}
+  if(saved){ tryUnlock(saved, true).then(function(ok){ if(!ok){ lockUI(); } }); }
+})();
+</script>
+</body>
+</html>
