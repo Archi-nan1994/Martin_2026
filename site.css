@@ -614,3 +614,6 @@ p { margin: 0 0 18px; }
   .nav a { font-size: 14px; }
   .brand img { height: 34px; }
 }
+/* 教学体系两卡栅格 */
+.system.two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 980px) { .system.two { grid-template-columns: 1fr; } }
